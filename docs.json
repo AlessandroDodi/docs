@@ -278,7 +278,11 @@
                   "leggere-budget-e-scostamento",
                   "confrontare-budget-di-due-mesi",
                   "leggere-lo-scadenziario",
-                  "segnare-pagate-fatture-dallo-scadenziario"
+                  "segnare-pagate-fatture-dallo-scadenziario",
+                  "leggere-la-prima-nota",
+                  "aggiungere-movimento-in-prima-nota",
+                  "contare-la-cassa-in-prima-nota",
+                  "scaricare-prima-nota-excel"
                 ]
               },
               {
@@ -340,7 +344,13 @@
                   "vedere-la-giornata-nel-planning",
                   "vedere-costo-del-personale-sui-turni",
                   "leggere-gli-avvisi-del-planning",
-                  "segnare-ferie-o-malattia"
+                  "segnare-ferie-o-malattia",
+                  "approvare-o-rifiutare-richiesta-ferie",
+                  "chiedere-ferie-o-permesso",
+                  "vedere-i-miei-turni",
+                  "timbrare-entrata-e-uscita",
+                  "leggere-presenze-della-settimana",
+                  "esportare-presenze-per-il-consulente"
                 ]
               },
               {

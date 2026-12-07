@@ -1,0 +1,41 @@
+---
+title: "Come si esportano le presenze per il consulente"
+description: "Da Presenze scarichi in CSV, per Excel, i turni e le timbrature della settimana o di tutto il mese da mandare al consulente del lavoro."
+keywords: ["come mando le ore al consulente del lavoro", "esportare le presenze in excel", "scaricare le ore dei dipendenti", "ore lavorate del mese", "file per la busta paga", "presenze in csv", "riepilogo ore dipendenti per il commercialista", "esporta per il consulente", "ore dei dipendenti a fine mese", "scaricare le timbrature"]
+noindex: true
+---
+
+A fine mese il consulente del lavoro ha bisogno delle ore di ognuno. Da Presenze le scarichi in un file CSV che si apre con Excel: una riga per turno, con orari previsti e timbrati. Serve il permesso **Presenze**.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/turni/presenze" horizontal />
+
+## Scaricare le ore
+
+<Steps>
+  <Step>
+    Apri [Presenze](https://www.qubisoftware.com/dashboard/turni/presenze). Se vuoi solo una settimana, vai a quella con le frecce accanto alle date.
+  </Step>
+  <Step>
+    Premi **Esporta per il consulente**, in alto a destra.
+  </Step>
+  <Step>
+    Scegli cosa scaricare: **Questa settimana**, con le date della settimana che stai guardando, oppure **Tutto il mese**, con il nome del mese.
+
+    <Frame caption="Il menu «Esporta per il consulente» con «Questa settimana» e «Tutto il mese»">
+      <img src="/images/esportare-presenze-per-il-consulente/menu-esporta-488x402-5fe9cd7b.webp" alt="Il menu «Esporta per il consulente» con «Questa settimana» e «Tutto il mese»" width="488" height="402" />
+    </Frame>
+  </Step>
+  <Step>
+    Il file si scarica da solo: `presenze-` seguito dalla data di inizio della settimana, oppure dall'anno e dal mese.
+  </Step>
+</Steps>
+
+## Cosa c'è nel file
+
+Una riga per ogni turno e per ogni timbratura senza turno, con queste colonne: **Giorno**, **Persona**, **Inizio turno**, **Fine turno**, **Entrata**, **Uscita**, **Pausa (minuti)**, **Lavorate (minuti)**, **Pianificate (minuti)** e **Da controllare**.
+
+## Buono a sapersi
+
+- Il mese è quello in cui cade l'inizio della settimana che stai guardando. Se il mese non ha turni né timbrature, Qubi te lo dice e non scarica niente.
+- Prima di mandare il file controlla le righe con una segnalazione in **Da controllare**: vedi [Come si leggono le presenze della settimana](/leggere-presenze-della-settimana).
+- Le ferie e le malattie hanno un prospetto a parte, con la sigla di ogni giorno: lo scarichi da [Ferie e assenze](https://www.qubisoftware.com/dashboard/turni/assenze), dal menu **⋮**, con **Prospetto del mese per il consulente**.
