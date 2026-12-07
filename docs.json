@@ -63,6 +63,7 @@
                   "modificare-nome-foto-articolo",
                   "aggiungere-confezione-articolo",
                   "aggiungere-fornitore-prezzo-articolo",
+                  "storico-prezzi-articolo",
                   "allergeni-articolo",
                   "valori-nutrizionali-articolo",
                   "scorta-minima-articolo",
@@ -70,7 +71,9 @@
                   "resa-scarto-articolo",
                   "applicare-tag-a-piu-articoli",
                   "unificare-articoli-doppi",
+                  "separare-confezioni-in-nuovo-articolo",
                   "eliminare-articolo",
+                  "cambiare-unita-riferimento-articolo",
                   "creare-ricetta",
                   "creare-sottocategoria-ricette",
                   "aggiungere-ingredienti-ricetta",
@@ -132,7 +135,10 @@
                   "scaricare-fatture-xml-pdf",
                   "controllo-costi-segnalazioni",
                   "collegare-cassetto-fiscale",
-                  "ricevere-fatture-sdi"
+                  "ricevere-fatture-sdi",
+                  "collegare-sibill-fatture",
+                  "importare-fatture-pregresse",
+                  "scegliere-sede-importazione-fattura"
                 ]
               },
               {
@@ -142,6 +148,7 @@
                   "aggiungere-articolo-al-carrello",
                   "ordinare-ingredienti-ricetta-menu",
                   "aggiungere-sottoscorta-al-carrello",
+                  "aggiungere-al-carrello-con-ai",
                   "modificare-riga-carrello",
                   "togliere-articolo-o-svuotare-carrello",
                   "leggere-carrello-fornitori-sedi",
@@ -160,7 +167,13 @@
                   "importare-ddt-con-ai",
                   "personalizzare-messaggio-whatsapp-ordini",
                   "aggiungere-fornitore",
-                  "leggere-scheda-fornitore"
+                  "leggere-scheda-fornitore",
+                  "impostare-contatti-ordini-fornitore",
+                  "impostare-giorni-ordine-consegna-fornitore",
+                  "unire-fornitori-doppi",
+                  "eliminare-fornitore",
+                  "assegnare-fornitore-articolo",
+                  "confrontare-prezzi-fornitori"
                 ]
               },
               {

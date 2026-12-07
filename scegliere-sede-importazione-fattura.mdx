@@ -1,0 +1,76 @@
+---
+title: "Come si sceglie la sede di una fattura"
+description: "Se hai più sedi, quando carichi una fattura scegli la «Sede di importazione». Dopo puoi spostarla, o dividerne il costo tra più sedi."
+keywords: ["come scelgo la sede di una fattura", "ho due sedi dove carico le fatture", "la fattura è finita nella sede sbagliata", "ho provato a caricare tutte le fatture per entrambe le sedi", "dividere una fattura tra due sedi", "stessa partita iva due locali", "spostare una fattura in un'altra sede", "le fatture del cassetto fiscale in che sede vanno", "sede di importazione", "fattura sede sbaliata", "più sedi"]
+noindex: true
+---
+
+Con più sedi, ogni fattura deve finire in quella giusta: è lì che Qubi mette il costo e aggiorna i prezzi degli articoli. La sede la scegli quando carichi la fattura, e se ti sbagli la cambi dopo.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/invoices/invoices" horizontal />
+
+## Scegliere la sede quando carichi
+
+<Steps>
+  <Step>
+    Apri [Fatture](https://www.qubisoftware.com/dashboard/invoices/invoices) e premi **Importa fattura in XML**.
+  </Step>
+  <Step>
+    Scegli la sede in **Sede di importazione**, in cima alla finestra: la fattura verrà caricata lì.
+
+    <Frame caption="La finestra per caricare una fattura, con il campo «Sede di importazione»">
+      <img src="/images/scegliere-sede-importazione-fattura/sede-importazione-1200x1278-e4b8e8a2.webp" alt="La finestra per caricare una fattura, con il campo «Sede di importazione»" width="1200" height="1278" />
+    </Frame>
+  </Step>
+  <Step>
+    Leggi la riga di conferma sopra il riquadro del file: **Importazione attiva su**, seguita dal nome della sede.
+  </Step>
+  <Step>
+    Trascina il file e premi **Carica**.
+  </Step>
+</Steps>
+
+<Warning>
+  Se lasci **Tutte le sedi**, la fattura viene caricata su tutte le sedi insieme. Qubi te lo ricorda con un avviso: se la fattura è di una sede sola, sceglila prima di caricare.
+</Warning>
+
+## Spostare una fattura o dividerla tra più sedi
+
+<Steps>
+  <Step>
+    Premi i tre puntini in fondo alla riga della fattura e scegli **Modifica**.
+  </Step>
+  <Step>
+    Cambia la sede in **Sede/i**: togli quella sbagliata e scegli quella giusta.
+  </Step>
+  <Step>
+    Scegli più sedi nello stesso campo se la fattura riguarda più locali: Qubi divide il costo in parti uguali tra le sedi scelte.
+  </Step>
+  <Step>
+    Premi **Salva Modifiche**.
+  </Step>
+</Steps>
+
+## Fatture che arrivano da sole
+
+<Steps>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings?tab=integrations), alla voce **Integrazioni**, e scegli la scheda **Cassetto fiscale**: sotto ogni Partita IVA leggi **Sedi**, cioè le sedi che ricevono le sue fatture.
+  </Step>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings?tab=general&sezione=automazioni), alla scheda **Automazioni**, se due sedi hanno la stessa Partita IVA, e scorri fino a **Fatture e sedi**.
+  </Step>
+  <Step>
+    Clicca **Due sedi ricevono fatture simili? Ecco come distinguerle**: trovi la dicitura da far scrivere ai fornitori in fattura, una per ogni sede, nel formato `sede qubi: nome sede`. Quando Qubi la trova, mette la fattura nella sede giusta.
+
+    <Frame caption="La sezione «Fatture e sedi» con la dicitura da dare ai fornitori per ogni sede">
+      <img src="/images/scegliere-sede-importazione-fattura/fatture-e-sedi-1600x387-9c27dbf3.webp" alt="La sezione «Fatture e sedi» con la dicitura da dare ai fornitori per ogni sede" width="1600" height="387" />
+    </Frame>
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- L'autocollegamento lavora sulle fatture di una sede sola: le righe delle fatture che riguardano più sedi le confermi tu.
+- Tutti i campi della scheda **Modifica Fattura** sono spiegati in [Come si modificano i dati di una fattura](/modificare-dati-fattura).
+- Per aggiungere una sede o correggerne la Partita IVA: [Come si modificano i dati di una sede](/modificare-i-dati-di-una-sede).

@@ -1,0 +1,45 @@
+---
+title: "Come si collegano le fatture con Sibill"
+description: "Se usi già Sibill, incolli la sua API key nelle Impostazioni: Qubi trova l'azienda con la stessa Partita IVA e scarica le fatture ogni giorno."
+keywords: ["come collego sibill", "uso sibill posso collegarlo a qubi", "dove metto la api key di sibill", "sibill ha rifiutato la chiave", "importare le fatture da sibill", "api key sibill", "collegare sibil", "la chiave sibill non funziona", "sibill"]
+noindex: true
+---
+
+Se le fatture della tua attività le segui già con Sibill, non serve altro: dai a Qubi la chiave di Sibill e le fatture dei fornitori passano da lì.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/settings?tab=integrations" horizontal />
+
+## Collegare Sibill
+
+<Steps>
+  <Step>
+    Genera una API key in Sibill, in **Impostazioni** alla voce **Connettori**, e copia il token segreto che Sibill ti mostra in quel momento: è lungo 36 caratteri.
+  </Step>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings?tab=integrations), alla voce **Integrazioni**, scegli la scheda **Cassetto fiscale** e premi **Configura** accanto alla Partita IVA.
+  </Step>
+  <Step>
+    Scegli **Sibill** in **Tipo di collegamento**.
+  </Step>
+  <Step>
+    Incolla la chiave nel campo **Sibill API key**.
+
+    <Frame caption="La finestra del collegamento con Sibill e il campo per la API key">
+      <img src="/images/collegare-sibill-fatture/sibill-1200x952-7a83501f.webp" alt="La finestra del collegamento con Sibill e il campo per la API key" width="1200" height="952" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Salva**: Qubi collega da solo l'azienda di Sibill che ha la stessa Partita IVA della sede. Sotto la Partita IVA leggi **Azienda collegata** con il suo nome.
+  </Step>
+</Steps>
+
+<Warning>
+  Va incollato il token segreto, non il nome della chiave: quello che comincia con `api-key-` è il nome, e Qubi non lo accetta. Se il token non lo vedi più, genera una chiave nuova su Sibill.
+</Warning>
+
+## Buono a sapersi
+
+- Dopo il salvataggio Qubi scarica da solo le fatture degli ultimi 7 giorni, poi si aggiorna ogni giorno.
+- Per le fatture più vecchie c'è l'importazione a mano: [Come si importano le fatture già emesse](/importare-fatture-pregresse).
+- Se sotto la Partita IVA leggi che Sibill ha rifiutato la API key, premi **Modifica** e incollala di nuovo.
+- Gli altri modi per ricevere le fatture: [Come si collega il cassetto fiscale](/collegare-cassetto-fiscale).
