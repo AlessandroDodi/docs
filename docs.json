@@ -66,243 +66,428 @@
                 "group": "Articoli, ricette e menu",
                 "icon": "chef-hat",
                 "pages": [
-                  "aggiungere-articolo-a-mano",
-                  "importare-articoli-da-excel",
-                  "compilare-template-excel-articoli",
-                  "aggiornare-articoli-da-excel",
-                  "caricare-giacenza-iniziale-da-excel",
-                  "importare-articolo-dal-catalogo",
-                  "importare-articolo-con-codice-a-barre",
-                  "creare-articoli-da-whatsapp",
-                  "creare-articoli-con-assistente",
-                  "creare-articoli-a-voce",
-                  "cercare-filtrare-articoli",
-                  "leggere-scheda-articolo",
-                  "modificare-nome-foto-articolo",
-                  "compilare-articolo-con-ai",
-                  "aggiungere-confezione-articolo",
-                  "aggiungere-fornitore-prezzo-articolo",
-                  "storico-prezzi-articolo",
-                  "allergeni-articolo",
-                  "valori-nutrizionali-articolo",
-                  "scorta-minima-articolo",
-                  "conservazione-shelf-life-articolo",
-                  "resa-scarto-articolo",
-                  "applicare-tag-a-piu-articoli",
-                  "unificare-articoli-doppi",
-                  "separare-confezioni-in-nuovo-articolo",
-                  "eliminare-articolo",
-                  "cambiare-unita-riferimento-articolo",
-                  "sedi-articolo",
-                  "creare-ricetta",
-                  "creare-sottocategoria-ricette",
-                  "aggiungere-ingredienti-ricetta",
-                  "calcolare-food-cost-ricetta",
-                  "scarto-e-resa-ricetta",
-                  "prezzo-vendita-e-margine-ricetta",
-                  "leggere-costi-ricetta",
-                  "modificare-ricetta",
-                  "duplicare-ricetta",
-                  "eliminare-ricetta",
-                  "usare-semilavorato-in-ricetta",
-                  "allergeni-ricetta",
-                  "cercare-e-filtrare-ricette",
-                  "foto-ricetta",
-                  "aggiungere-ingredienti-con-ai",
-                  "procedura-ricetta",
-                  "riproporzionare-ricetta",
-                  "scaricare-scheda-ricetta-pdf",
-                  "importare-ricette-excel",
-                  "stampare-tutte-le-ricette",
-                  "stampare-etichetta-ricetta",
-                  "cambiare-formato-etichette",
-                  "stampare-etichetta-lotto-produzione",
-                  "creare-menu",
-                  "aggiungere-ricette-al-menu",
-                  "libro-allergeni-menu",
-                  "pubblicare-menu-digitale",
-                  "personalizzare-menu-digitale",
-                  "scaricare-qr-menu",
-                  "aggiungere-coperto"
+                  {
+                    "group": "Aggiungere articoli",
+                    "pages": [
+                      "aggiungere-articolo-a-mano",
+                      "importare-articolo-dal-catalogo",
+                      "importare-articolo-con-codice-a-barre",
+                      "creare-articoli-da-whatsapp",
+                      "creare-articoli-con-assistente",
+                      "creare-articoli-a-voce"
+                    ]
+                  },
+                  {
+                    "group": "Import da Excel",
+                    "pages": [
+                      "importare-articoli-da-excel",
+                      "compilare-template-excel-articoli",
+                      "aggiornare-articoli-da-excel",
+                      "caricare-giacenza-iniziale-da-excel",
+                      "importare-ricette-excel"
+                    ]
+                  },
+                  {
+                    "group": "Scheda articolo",
+                    "pages": [
+                      "cercare-filtrare-articoli",
+                      "leggere-scheda-articolo",
+                      "modificare-nome-foto-articolo",
+                      "compilare-articolo-con-ai",
+                      "aggiungere-confezione-articolo",
+                      "aggiungere-fornitore-prezzo-articolo",
+                      "storico-prezzi-articolo",
+                      "allergeni-articolo",
+                      "valori-nutrizionali-articolo",
+                      "scorta-minima-articolo",
+                      "conservazione-shelf-life-articolo",
+                      "resa-scarto-articolo",
+                      "cambiare-unita-riferimento-articolo",
+                      "sedi-articolo"
+                    ]
+                  },
+                  {
+                    "group": "Pulire il catalogo",
+                    "pages": [
+                      "applicare-tag-a-piu-articoli",
+                      "unificare-articoli-doppi",
+                      "separare-confezioni-in-nuovo-articolo",
+                      "eliminare-articolo"
+                    ]
+                  },
+                  {
+                    "group": "Ricette",
+                    "pages": [
+                      "creare-ricetta",
+                      "creare-sottocategoria-ricette",
+                      "aggiungere-ingredienti-ricetta",
+                      "modificare-ricetta",
+                      "duplicare-ricetta",
+                      "eliminare-ricetta",
+                      "usare-semilavorato-in-ricetta",
+                      "allergeni-ricetta",
+                      "cercare-e-filtrare-ricette",
+                      "foto-ricetta",
+                      "aggiungere-ingredienti-con-ai",
+                      "procedura-ricetta",
+                      "riproporzionare-ricetta"
+                    ]
+                  },
+                  {
+                    "group": "Food cost",
+                    "pages": [
+                      "calcolare-food-cost-ricetta",
+                      "scarto-e-resa-ricetta",
+                      "prezzo-vendita-e-margine-ricetta",
+                      "leggere-costi-ricetta"
+                    ]
+                  },
+                  {
+                    "group": "Stampe ed etichette",
+                    "pages": [
+                      "scaricare-scheda-ricetta-pdf",
+                      "stampare-tutte-le-ricette",
+                      "stampare-etichetta-ricetta",
+                      "cambiare-formato-etichette",
+                      "stampare-etichetta-lotto-produzione"
+                    ]
+                  },
+                  {
+                    "group": "Menu",
+                    "pages": [
+                      "creare-menu",
+                      "aggiungere-ricette-al-menu",
+                      "libro-allergeni-menu",
+                      "pubblicare-menu-digitale",
+                      "personalizzare-menu-digitale",
+                      "scaricare-qr-menu",
+                      "aggiungere-coperto"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Fatture e DDT",
                 "icon": "receipt-text",
                 "pages": [
-                  "importare-fattura-xml",
-                  "leggere-elenco-fatture",
-                  "cercare-e-filtrare-fatture",
-                  "aprire-fattura-e-leggere-righe",
-                  "modificare-dati-fattura",
-                  "collegare-righe-fattura-articoli",
-                  "creare-articolo-da-riga-fattura",
-                  "ignorare-riga-fattura",
-                  "correggere-collegamento-riga-fattura",
-                  "attivare-autocollegamento-fatture",
-                  "controllare-autocollegamento",
-                  "collegamento-di-massa-fatture",
-                  "prezzi-e-costi-dopo-collegamento",
-                  "variazioni-prezzo-fatture",
-                  "nota-di-credito-fornitore",
-                  "fattura-doppia-o-gia-presente",
-                  "eliminare-o-ricaricare-fattura",
-                  "caricare-ddt-foto-pdf",
-                  "confrontare-ddt-e-fattura",
-                  "mandare-fattura-a-magazzino",
-                  "segnare-fattura-pagata",
-                  "rateizzare-fattura",
-                  "scaricare-fatture-xml-pdf",
-                  "controllo-costi-segnalazioni",
-                  "collegare-cassetto-fiscale",
-                  "ricevere-fatture-sdi",
-                  "collegare-sibill-fatture",
-                  "importare-fatture-pregresse",
-                  "scegliere-sede-importazione-fattura",
-                  "fornitore-creato-da-fattura"
+                  {
+                    "group": "Caricare le fatture",
+                    "pages": [
+                      "importare-fattura-xml",
+                      "fattura-doppia-o-gia-presente",
+                      "collegare-cassetto-fiscale",
+                      "ricevere-fatture-sdi",
+                      "collegare-sibill-fatture",
+                      "importare-fatture-pregresse",
+                      "scegliere-sede-importazione-fattura",
+                      "fornitore-creato-da-fattura"
+                    ]
+                  },
+                  {
+                    "group": "Leggere e modificare",
+                    "pages": [
+                      "leggere-elenco-fatture",
+                      "cercare-e-filtrare-fatture",
+                      "aprire-fattura-e-leggere-righe",
+                      "modificare-dati-fattura",
+                      "nota-di-credito-fornitore",
+                      "eliminare-o-ricaricare-fattura",
+                      "scaricare-fatture-xml-pdf"
+                    ]
+                  },
+                  {
+                    "group": "Collegare le righe agli articoli",
+                    "pages": [
+                      "collegare-righe-fattura-articoli",
+                      "creare-articolo-da-riga-fattura",
+                      "ignorare-riga-fattura",
+                      "correggere-collegamento-riga-fattura",
+                      "attivare-autocollegamento-fatture",
+                      "controllare-autocollegamento",
+                      "collegamento-di-massa-fatture"
+                    ]
+                  },
+                  {
+                    "group": "Prezzi e controlli",
+                    "pages": [
+                      "prezzi-e-costi-dopo-collegamento",
+                      "variazioni-prezzo-fatture",
+                      "controllo-costi-segnalazioni"
+                    ]
+                  },
+                  {
+                    "group": "DDT e magazzino",
+                    "pages": [
+                      "caricare-ddt-foto-pdf",
+                      "confrontare-ddt-e-fattura",
+                      "mandare-fattura-a-magazzino"
+                    ]
+                  },
+                  {
+                    "group": "Pagamenti",
+                    "pages": [
+                      "segnare-fattura-pagata",
+                      "rateizzare-fattura"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Ordini e fornitori",
                 "icon": "shopping-cart",
                 "pages": [
-                  "aggiungere-articolo-al-carrello",
-                  "ordinare-ingredienti-ricetta-menu",
-                  "aggiungere-sottoscorta-al-carrello",
-                  "aggiungere-al-carrello-con-ai",
-                  "modificare-riga-carrello",
-                  "togliere-articolo-o-svuotare-carrello",
-                  "leggere-carrello-fornitori-sedi",
-                  "scaricare-pdf-carrello",
-                  "vedere-storico-carrello",
-                  "inviare-ordine-fornitore",
-                  "dividere-ordine-per-reparto",
-                  "leggere-elenco-ordini",
-                  "leggere-dettaglio-ordine",
-                  "ricevere-merce-ordine",
-                  "registrare-consegna-parziale",
-                  "scaricare-pdf-ordine",
-                  "rimandare-ordine-fornitore",
-                  "rifare-o-correggere-ordine",
-                  "eliminare-ordine",
-                  "importare-ddt-con-ai",
-                  "personalizzare-messaggio-whatsapp-ordini",
-                  "aggiungere-fornitore",
-                  "leggere-scheda-fornitore",
-                  "impostare-contatti-ordini-fornitore",
-                  "impostare-giorni-ordine-consegna-fornitore",
-                  "unire-fornitori-doppi",
-                  "eliminare-fornitore",
-                  "assegnare-fornitore-articolo",
-                  "confrontare-prezzi-fornitori",
-                  "vedere-ordini-fatture-fornitore"
+                  {
+                    "group": "Carrello",
+                    "pages": [
+                      "aggiungere-articolo-al-carrello",
+                      "ordinare-ingredienti-ricetta-menu",
+                      "aggiungere-sottoscorta-al-carrello",
+                      "aggiungere-al-carrello-con-ai",
+                      "modificare-riga-carrello",
+                      "togliere-articolo-o-svuotare-carrello",
+                      "leggere-carrello-fornitori-sedi",
+                      "scaricare-pdf-carrello",
+                      "vedere-storico-carrello"
+                    ]
+                  },
+                  {
+                    "group": "Ordini",
+                    "pages": [
+                      "inviare-ordine-fornitore",
+                      "dividere-ordine-per-reparto",
+                      "leggere-elenco-ordini",
+                      "leggere-dettaglio-ordine",
+                      "scaricare-pdf-ordine",
+                      "rimandare-ordine-fornitore",
+                      "rifare-o-correggere-ordine",
+                      "eliminare-ordine",
+                      "personalizzare-messaggio-whatsapp-ordini"
+                    ]
+                  },
+                  {
+                    "group": "Consegne",
+                    "pages": [
+                      "ricevere-merce-ordine",
+                      "registrare-consegna-parziale",
+                      "importare-ddt-con-ai"
+                    ]
+                  },
+                  {
+                    "group": "Fornitori",
+                    "pages": [
+                      "aggiungere-fornitore",
+                      "leggere-scheda-fornitore",
+                      "impostare-contatti-ordini-fornitore",
+                      "impostare-giorni-ordine-consegna-fornitore",
+                      "unire-fornitori-doppi",
+                      "eliminare-fornitore",
+                      "assegnare-fornitore-articolo",
+                      "confrontare-prezzi-fornitori",
+                      "vedere-ordini-fatture-fornitore"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Inventario",
                 "icon": "package",
                 "pages": [
-                  "leggere-pagina-inventario",
-                  "filtrare-inventario",
-                  "vedere-giacenza-per-sede",
-                  "stock-negativo-inventario",
-                  "caricare-merce-in-magazzino-a-mano",
-                  "registrare-spreco-magazzino",
-                  "registrare-vendita-da-inventario",
-                  "trasferire-merce-tra-sedi",
-                  "correggere-giacenza-articolo",
-                  "fare-conta-inventario",
-                  "conta-inventario-da-telefono",
-                  "importare-conta-inventario-excel",
-                  "scaricare-inventario-excel",
-                  "caricare-magazzino-dalle-fatture",
-                  "vedere-lotti-articolo",
-                  "controllare-scadenze-magazzino",
-                  "vedere-articoli-sottoscorta",
-                  "storico-movimenti-magazzino",
-                  "registrare-produzione-ricetta",
-                  "scegliere-lotti-ingredienti-produzione",
-                  "vedere-elenco-produzioni",
-                  "stampare-qr-inventario",
-                  "contare-inventario-con-qr",
-                  "valore-magazzino-nel-tempo",
-                  "assegnare-frigo-articolo-inventario",
-                  "muovere-magazzino-da-whatsapp"
+                  {
+                    "group": "Giacenze",
+                    "pages": [
+                      "leggere-pagina-inventario",
+                      "filtrare-inventario",
+                      "vedere-giacenza-per-sede",
+                      "stock-negativo-inventario",
+                      "valore-magazzino-nel-tempo",
+                      "assegnare-frigo-articolo-inventario"
+                    ]
+                  },
+                  {
+                    "group": "Movimenti",
+                    "pages": [
+                      "caricare-merce-in-magazzino-a-mano",
+                      "registrare-spreco-magazzino",
+                      "registrare-vendita-da-inventario",
+                      "trasferire-merce-tra-sedi",
+                      "correggere-giacenza-articolo",
+                      "caricare-magazzino-dalle-fatture",
+                      "storico-movimenti-magazzino",
+                      "muovere-magazzino-da-whatsapp"
+                    ]
+                  },
+                  {
+                    "group": "Conta",
+                    "pages": [
+                      "fare-conta-inventario",
+                      "conta-inventario-da-telefono",
+                      "importare-conta-inventario-excel",
+                      "scaricare-inventario-excel",
+                      "stampare-qr-inventario",
+                      "contare-inventario-con-qr"
+                    ]
+                  },
+                  {
+                    "group": "Lotti, scadenze e scorte",
+                    "pages": [
+                      "vedere-lotti-articolo",
+                      "controllare-scadenze-magazzino",
+                      "vedere-articoli-sottoscorta"
+                    ]
+                  },
+                  {
+                    "group": "Produzioni",
+                    "pages": [
+                      "registrare-produzione-ricetta",
+                      "scegliere-lotti-ingredienti-produzione",
+                      "vedere-elenco-produzioni"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "HACCP",
                 "icon": "thermometer",
                 "pages": [
-                  "leggere-pagina-haccp",
-                  "aggiungere-frigorifero-haccp",
-                  "cambiare-range-temperatura-frigo",
-                  "registrare-temperatura-frigo",
-                  "recuperare-controllo-haccp-in-ritardo",
-                  "temperatura-fuori-range-cosa-fare",
-                  "chiudere-non-conformita-haccp",
-                  "registrare-sanificazione-attrezzatura",
-                  "aggiungere-attrezzatura-da-sanificare",
-                  "compilare-registri-haccp-da-telefono",
-                  "registrare-abbattimento",
-                  "registrare-cottura-al-cuore",
-                  "registrare-mantenimento-caldo",
-                  "stampare-storico-haccp-pdf",
-                  "generare-report-haccp-asl",
-                  "aggiungere-addetto-haccp",
-                  "generare-manuale-autocontrollo-haccp",
-                  "caricare-documento-haccp",
-                  "registrare-scongelamento",
-                  "registrare-olio-di-frittura",
-                  "registrare-ricevimento-merci-haccp",
-                  "completare-ricevimento-merci-con-ddt",
-                  "registrare-pulizie-locali",
-                  "registrare-controllo-infestanti",
-                  "registrare-manutenzione-attrezzatura",
-                  "registrare-smaltimento-alimenti",
-                  "compilare-checklist-apertura-chiusura",
-                  "registrare-reclamo-cliente"
+                  {
+                    "group": "Come funziona",
+                    "pages": [
+                      "leggere-pagina-haccp",
+                      "recuperare-controllo-haccp-in-ritardo",
+                      "compilare-registri-haccp-da-telefono",
+                      "compilare-checklist-apertura-chiusura"
+                    ]
+                  },
+                  {
+                    "group": "Temperature",
+                    "pages": [
+                      "aggiungere-frigorifero-haccp",
+                      "cambiare-range-temperatura-frigo",
+                      "registrare-temperatura-frigo",
+                      "temperatura-fuori-range-cosa-fare",
+                      "chiudere-non-conformita-haccp"
+                    ]
+                  },
+                  {
+                    "group": "Pulizie e manutenzione",
+                    "pages": [
+                      "registrare-sanificazione-attrezzatura",
+                      "aggiungere-attrezzatura-da-sanificare",
+                      "registrare-pulizie-locali",
+                      "registrare-controllo-infestanti",
+                      "registrare-manutenzione-attrezzatura"
+                    ]
+                  },
+                  {
+                    "group": "Cottura e conservazione",
+                    "pages": [
+                      "registrare-abbattimento",
+                      "registrare-cottura-al-cuore",
+                      "registrare-mantenimento-caldo",
+                      "registrare-scongelamento",
+                      "registrare-olio-di-frittura"
+                    ]
+                  },
+                  {
+                    "group": "Documenti e controlli ASL",
+                    "pages": [
+                      "stampare-storico-haccp-pdf",
+                      "generare-report-haccp-asl",
+                      "aggiungere-addetto-haccp",
+                      "generare-manuale-autocontrollo-haccp",
+                      "caricare-documento-haccp"
+                    ]
+                  },
+                  {
+                    "group": "Merci e reclami",
+                    "pages": [
+                      "registrare-ricevimento-merci-haccp",
+                      "completare-ricevimento-merci-con-ddt",
+                      "registrare-smaltimento-alimenti",
+                      "registrare-reclamo-cliente"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Costi e scadenze",
                 "icon": "wallet",
                 "pages": [
-                  "aggiungere-costo-fisso-o-ricorrente",
-                  "modificare-o-eliminare-un-costo",
-                  "importare-costi-da-excel",
-                  "segnare-costo-pagato",
-                  "leggere-i-costi-del-mese",
-                  "scegliere-la-categoria-di-un-costo",
-                  "impostare-il-budget",
-                  "leggere-budget-e-scostamento",
-                  "confrontare-budget-di-due-mesi",
-                  "leggere-lo-scadenziario",
-                  "segnare-pagate-fatture-dallo-scadenziario",
-                  "leggere-la-prima-nota",
-                  "aggiungere-movimento-in-prima-nota",
-                  "contare-la-cassa-in-prima-nota",
-                  "scaricare-prima-nota-excel"
+                  {
+                    "group": "Costi fissi",
+                    "pages": [
+                      "aggiungere-costo-fisso-o-ricorrente",
+                      "modificare-o-eliminare-un-costo",
+                      "importare-costi-da-excel",
+                      "segnare-costo-pagato",
+                      "leggere-i-costi-del-mese",
+                      "scegliere-la-categoria-di-un-costo"
+                    ]
+                  },
+                  {
+                    "group": "Budget",
+                    "pages": [
+                      "impostare-il-budget",
+                      "leggere-budget-e-scostamento",
+                      "confrontare-budget-di-due-mesi"
+                    ]
+                  },
+                  {
+                    "group": "Scadenziario",
+                    "pages": [
+                      "leggere-lo-scadenziario",
+                      "segnare-pagate-fatture-dallo-scadenziario"
+                    ]
+                  },
+                  {
+                    "group": "Prima nota",
+                    "pages": [
+                      "leggere-la-prima-nota",
+                      "aggiungere-movimento-in-prima-nota",
+                      "contare-la-cassa-in-prima-nota",
+                      "scaricare-prima-nota-excel"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Analitiche",
                 "icon": "chart-column",
                 "pages": [
-                  "dove-trovo-le-analitiche",
-                  "cambiare-periodo-analitiche",
-                  "leggere-matrice-ricette",
-                  "leggere-analitiche-vendite",
-                  "leggere-analitiche-spreco",
-                  "scaricare-sprechi-in-csv",
-                  "leggere-analitiche-inventario",
-                  "leggere-analitiche-fornitura",
-                  "leggere-analitiche-costi",
-                  "leggere-analitiche-mol-ebitda",
-                  "leggere-analitica-budget",
-                  "analizzare-la-spesa-per-tag",
-                  "leggere-analitiche-recensioni",
-                  "leggere-le-spiegazioni-dei-grafici"
+                  {
+                    "group": "Come si usano",
+                    "pages": [
+                      "dove-trovo-le-analitiche",
+                      "cambiare-periodo-analitiche",
+                      "leggere-le-spiegazioni-dei-grafici"
+                    ]
+                  },
+                  {
+                    "group": "Vendite e ricette",
+                    "pages": [
+                      "leggere-matrice-ricette",
+                      "leggere-analitiche-vendite",
+                      "leggere-analitiche-recensioni"
+                    ]
+                  },
+                  {
+                    "group": "Magazzino e sprechi",
+                    "pages": [
+                      "leggere-analitiche-spreco",
+                      "scaricare-sprechi-in-csv",
+                      "leggere-analitiche-inventario"
+                    ]
+                  },
+                  {
+                    "group": "Acquisti e costi",
+                    "pages": [
+                      "leggere-analitiche-fornitura",
+                      "leggere-analitiche-costi",
+                      "leggere-analitiche-mol-ebitda",
+                      "leggere-analitica-budget",
+                      "analizzare-la-spesa-per-tag"
+                    ]
+                  }
                 ]
               },
               {
@@ -325,114 +510,204 @@
                 "group": "Personale e turni",
                 "icon": "users",
                 "pages": [
-                  "aggiungere-un-dipendente",
-                  "modificare-dati-e-contratto-dipendente",
-                  "assegnare-mansioni-e-reparto-al-dipendente",
-                  "collegare-account-qubi-al-dipendente",
-                  "scegliere-sedi-dove-lavora-il-dipendente",
-                  "archiviare-dipendente-che-non-lavora-piu",
-                  "creare-un-turno",
-                  "creare-turno-spezzato",
-                  "pubblicare-i-turni",
-                  "modificare-o-eliminare-un-turno",
-                  "ripetere-turno-su-piu-giorni",
-                  "copiare-la-settimana-precedente",
-                  "usare-turni-preimpostati-nel-planning",
-                  "spostare-o-copiare-un-turno",
-                  "lasciare-un-turno-scoperto",
-                  "stampare-il-piano-dei-turni",
-                  "vedere-la-giornata-nel-planning",
-                  "vedere-costo-del-personale-sui-turni",
-                  "leggere-gli-avvisi-del-planning",
-                  "segnare-ferie-o-malattia",
-                  "approvare-o-rifiutare-richiesta-ferie",
-                  "chiedere-ferie-o-permesso",
-                  "vedere-i-miei-turni",
-                  "timbrare-entrata-e-uscita",
-                  "leggere-presenze-della-settimana",
-                  "esportare-presenze-per-il-consulente"
+                  {
+                    "group": "Dipendenti",
+                    "pages": [
+                      "aggiungere-un-dipendente",
+                      "modificare-dati-e-contratto-dipendente",
+                      "assegnare-mansioni-e-reparto-al-dipendente",
+                      "collegare-account-qubi-al-dipendente",
+                      "scegliere-sedi-dove-lavora-il-dipendente",
+                      "archiviare-dipendente-che-non-lavora-piu"
+                    ]
+                  },
+                  {
+                    "group": "Turni",
+                    "pages": [
+                      "creare-un-turno",
+                      "creare-turno-spezzato",
+                      "pubblicare-i-turni",
+                      "modificare-o-eliminare-un-turno",
+                      "ripetere-turno-su-piu-giorni",
+                      "copiare-la-settimana-precedente",
+                      "usare-turni-preimpostati-nel-planning",
+                      "spostare-o-copiare-un-turno",
+                      "lasciare-un-turno-scoperto",
+                      "stampare-il-piano-dei-turni",
+                      "vedere-la-giornata-nel-planning",
+                      "vedere-costo-del-personale-sui-turni",
+                      "leggere-gli-avvisi-del-planning"
+                    ]
+                  },
+                  {
+                    "group": "Ferie e assenze",
+                    "pages": [
+                      "segnare-ferie-o-malattia",
+                      "approvare-o-rifiutare-richiesta-ferie",
+                      "chiedere-ferie-o-permesso"
+                    ]
+                  },
+                  {
+                    "group": "Presenze e timbrature",
+                    "pages": [
+                      "vedere-i-miei-turni",
+                      "timbrare-entrata-e-uscita",
+                      "leggere-presenze-della-settimana",
+                      "esportare-presenze-per-il-consulente"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Assistente e WhatsApp",
                 "icon": "message-circle",
                 "pages": [
-                  "aprire-assistente-in-app",
-                  "cosa-chiedere-all-assistente",
-                  "chiedere-giacenze-all-assistente",
-                  "registrare-movimenti-con-assistente",
-                  "chiedere-food-cost-all-assistente",
-                  "creare-e-modificare-ricetta-in-chat",
-                  "riempire-carrello-in-chat",
-                  "chiedere-fatture-e-scadenze-all-assistente",
-                  "segnare-fattura-pagata-con-assistente",
-                  "registrare-temperature-haccp-in-chat",
-                  "chiedere-turni-e-presenze-all-assistente",
-                  "chiedere-vendite-e-numeri-all-assistente",
-                  "chiedere-comande-e-asporti-all-assistente",
-                  "chiedere-come-si-fa-all-assistente",
-                  "confermare-le-modifiche-dell-assistente",
-                  "eliminare-con-assistente",
-                  "controllare-cosa-ha-fatto-assistente",
-                  "riprendere-chat-della-cronologia",
-                  "parlare-con-una-persona-del-team",
-                  "cambiare-personalita-assistente",
-                  "cominciare-con-agente-whatsapp",
-                  "caricare-bolla-da-whatsapp"
+                  {
+                    "group": "Assistente in app",
+                    "pages": [
+                      "aprire-assistente-in-app",
+                      "cosa-chiedere-all-assistente",
+                      "chiedere-come-si-fa-all-assistente",
+                      "confermare-le-modifiche-dell-assistente",
+                      "eliminare-con-assistente",
+                      "controllare-cosa-ha-fatto-assistente",
+                      "riprendere-chat-della-cronologia",
+                      "parlare-con-una-persona-del-team",
+                      "cambiare-personalita-assistente"
+                    ]
+                  },
+                  {
+                    "group": "Cosa chiedere",
+                    "pages": [
+                      "chiedere-giacenze-all-assistente",
+                      "registrare-movimenti-con-assistente",
+                      "chiedere-food-cost-all-assistente",
+                      "creare-e-modificare-ricetta-in-chat",
+                      "riempire-carrello-in-chat",
+                      "chiedere-fatture-e-scadenze-all-assistente",
+                      "segnare-fattura-pagata-con-assistente",
+                      "registrare-temperature-haccp-in-chat",
+                      "chiedere-turni-e-presenze-all-assistente",
+                      "chiedere-vendite-e-numeri-all-assistente",
+                      "chiedere-comande-e-asporti-all-assistente"
+                    ]
+                  },
+                  {
+                    "group": "Agente WhatsApp",
+                    "pages": [
+                      "cominciare-con-agente-whatsapp",
+                      "caricare-bolla-da-whatsapp"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Account e impostazioni",
                 "icon": "settings",
                 "pages": [
-                  "mettere-la-modalita-scura",
-                  "cambiare-la-lingua",
-                  "cambiare-la-valuta",
-                  "modificare-nome-e-logo-attivita",
-                  "aggiungere-una-sede",
-                  "modificare-i-dati-di-una-sede",
-                  "impostare-orari-di-apertura",
-                  "segnare-ferie-e-chiusure",
-                  "cambiare-sede-e-attivita",
-                  "invitare-un-utente",
-                  "cambiare-ruolo-a-un-utente",
-                  "limitare-utente-ad-alcune-sedi",
-                  "creare-un-ruolo-personalizzato",
-                  "riservare-schede-dashboard-a-un-ruolo",
-                  "rimuovere-un-utente",
-                  "scegliere-le-notifiche",
-                  "ricevere-il-report-via-email",
-                  "gestire-le-sottocategorie",
-                  "gestire-i-tag-degli-articoli",
-                  "gestire-i-reparti",
-                  "riattivare-un-articolo-ignorato",
-                  "scegliere-colonne-scheda-ricetta",
-                  "attivare-i-registri-haccp",
-                  "scegliere-il-metodo-full-cost",
-                  "aggiungere-un-conto-di-pagamento",
-                  "scegliere-cosa-fa-qubi-da-solo",
-                  "cancellare-scontrini-o-svuotare-inventario",
-                  "abilitare-un-numero-whatsapp",
-                  "collegare-le-recensioni-google",
-                  "stampare-cartello-qr-recensioni",
-                  "attivare-ordini-dal-tavolo",
-                  "creare-una-formula-a-prezzo-fisso",
-                  "stampare-i-qr-dei-tavoli",
-                  "impostare-la-timbratura",
-                  "creare-mansioni-e-reparti-del-personale",
-                  "creare-turni-preimpostati",
-                  "impostare-ferie-e-assenze-del-personale",
-                  "attivare-l-abbonamento",
-                  "cambiare-piano-abbonamento",
-                  "gestire-pagamenti-e-fatture-abbonamento",
-                  "disdire-l-abbonamento",
-                  "modificare-il-profilo",
-                  "cambiare-la-password",
-                  "uscire-e-controllare-i-dispositivi",
-                  "lasciare-un-attivita",
-                  "comprimere-la-barra-laterale",
-                  "cercare-in-qubi",
-                  "trovare-guide-e-assistenza"
+                  {
+                    "group": "Preferenze",
+                    "pages": [
+                      "mettere-la-modalita-scura",
+                      "cambiare-la-lingua",
+                      "cambiare-la-valuta",
+                      "comprimere-la-barra-laterale",
+                      "cercare-in-qubi",
+                      "trovare-guide-e-assistenza"
+                    ]
+                  },
+                  {
+                    "group": "Attività e sedi",
+                    "pages": [
+                      "modificare-nome-e-logo-attivita",
+                      "aggiungere-una-sede",
+                      "modificare-i-dati-di-una-sede",
+                      "impostare-orari-di-apertura",
+                      "segnare-ferie-e-chiusure",
+                      "cambiare-sede-e-attivita"
+                    ]
+                  },
+                  {
+                    "group": "Utenti e ruoli",
+                    "pages": [
+                      "invitare-un-utente",
+                      "cambiare-ruolo-a-un-utente",
+                      "limitare-utente-ad-alcune-sedi",
+                      "creare-un-ruolo-personalizzato",
+                      "riservare-schede-dashboard-a-un-ruolo",
+                      "rimuovere-un-utente"
+                    ]
+                  },
+                  {
+                    "group": "Notifiche",
+                    "pages": [
+                      "scegliere-le-notifiche",
+                      "ricevere-il-report-via-email"
+                    ]
+                  },
+                  {
+                    "group": "Catalogo",
+                    "pages": [
+                      "gestire-le-sottocategorie",
+                      "gestire-i-tag-degli-articoli",
+                      "gestire-i-reparti",
+                      "riattivare-un-articolo-ignorato",
+                      "scegliere-colonne-scheda-ricetta"
+                    ]
+                  },
+                  {
+                    "group": "Generale e automazioni",
+                    "pages": [
+                      "attivare-i-registri-haccp",
+                      "scegliere-il-metodo-full-cost",
+                      "aggiungere-un-conto-di-pagamento",
+                      "scegliere-cosa-fa-qubi-da-solo",
+                      "cancellare-scontrini-o-svuotare-inventario"
+                    ]
+                  },
+                  {
+                    "group": "Integrazioni",
+                    "pages": [
+                      "abilitare-un-numero-whatsapp",
+                      "collegare-le-recensioni-google",
+                      "stampare-cartello-qr-recensioni"
+                    ]
+                  },
+                  {
+                    "group": "Ordini dal tavolo",
+                    "pages": [
+                      "attivare-ordini-dal-tavolo",
+                      "creare-una-formula-a-prezzo-fisso",
+                      "stampare-i-qr-dei-tavoli"
+                    ]
+                  },
+                  {
+                    "group": "Personale",
+                    "pages": [
+                      "impostare-la-timbratura",
+                      "creare-mansioni-e-reparti-del-personale",
+                      "creare-turni-preimpostati",
+                      "impostare-ferie-e-assenze-del-personale"
+                    ]
+                  },
+                  {
+                    "group": "Abbonamento",
+                    "pages": [
+                      "attivare-l-abbonamento",
+                      "cambiare-piano-abbonamento",
+                      "gestire-pagamenti-e-fatture-abbonamento",
+                      "disdire-l-abbonamento"
+                    ]
+                  },
+                  {
+                    "group": "Il tuo account",
+                    "pages": [
+                      "modificare-il-profilo",
+                      "cambiare-la-password",
+                      "uscire-e-controllare-i-dispositivi",
+                      "lasciare-un-attivita"
+                    ]
+                  }
                 ]
               }
             ]
