@@ -1,0 +1,61 @@
+---
+title: "Come si confronta la fattura con i DDT ricevuti"
+description: "Se un fornitore ti manda una sola fattura per più consegne, la imposti come «Riepilogo fornitore»: Qubi la confronta con la merce ricevuta nel periodo e ti mostra le differenze."
+keywords: ["come confronto la fattura con i ddt", "la fattura non corrisponde alla merce arrivata", "fattura di fine mese con tanti ddt", "fattura riepilogativa", "fattura differita", "mi hanno fatturato più di quello che ho ricevuto", "cosa vuol dire riepilogo fornitore", "cosa vuol dire verifica nella colonna inventario", "controllare la fattura del fornitore", "riconciliazione fornitore", "abbinare ddt e fatura"]
+noindex: true
+---
+
+Alcuni fornitori consegnano più volte nel mese, ogni volta con il suo DDT, e alla fine mandano una sola fattura per tutto. La merce è già in magazzino dai DDT: quella fattura non deve caricarla di nuovo, deve solo essere controllata. In Qubi la imposti come **Riepilogo fornitore**.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/invoices/invoices" horizontal />
+
+## Impostare la fattura come riepilogo
+
+<Steps>
+  <Step>
+    Apri [Fatture](https://www.qubisoftware.com/dashboard/invoices/invoices), premi i tre puntini in fondo alla riga della fattura e scegli **Modifica**.
+  </Step>
+  <Step>
+    Scegli **Riepilogo fornitore** in **Uso della fattura**, al posto di **Carico a inventario**.
+
+    <Frame caption="La scheda «Modifica Fattura» con le due scelte di «Uso della fattura»">
+      <img src="/images/confrontare-ddt-e-fattura/uso-fattura-1100x860-1aab717c.webp" alt="La scheda «Modifica Fattura» con le due scelte di «Uso della fattura»" width="1100" height="860" />
+    </Frame>
+  </Step>
+  <Step>
+    Compila **Competenza dal** e **Competenza al** con il periodo delle consegne che la fattura copre, per esempio dal primo all'ultimo giorno del mese.
+  </Step>
+  <Step>
+    Premi **Salva Modifiche**. Nell'elenco la fattura prende l'etichetta **Riepilogo** e nella colonna **Inventario** compare **Verifica**: questa fattura serve per il confronto e non carica il magazzino.
+  </Step>
+</Steps>
+
+## Leggere il confronto
+
+<Steps>
+  <Step>
+    Clicca la fattura per aprirla e scorri fino a **Riconciliazione fornitore**. Sotto il titolo leggi il periodo di competenza.
+  </Step>
+  <Step>
+    Guarda i quattro numeri in alto: **Totale fatturato**, **Totale ricevuto**, **Extra fatturato** e **Delta netto**. Se fatturato e ricevuto coincidono, la fattura torna.
+  </Step>
+  <Step>
+    Scorri la tabella: ogni riga è un articolo, con quanto c'è in **Fattura**, quanto risulta **Ricevuto** e la differenza in **Delta**.
+  </Step>
+  <Step>
+    Leggi la colonna **Stato** per capire cosa non torna: **Fatturato \> ricevuto**, **Ricevuto \> fatturato**, **Prezzo diverso**, **Ricevuto senza fattura**. Le righe a posto hanno **Allineata**.
+  </Step>
+  <Step>
+    Guarda la colonna **Ordini** per sapere da quali consegne arriva la merce di quella riga.
+  </Step>
+</Steps>
+
+<Note>
+  Le righe della fattura non ancora collegate a un articolo restano fuori dal confronto. Collegale prima: [Come si collegano le righe di una fattura agli articoli](/collegare-righe-fattura-articoli).
+</Note>
+
+## Buono a sapersi
+
+- Il confronto usa la merce ricevuta dagli ordini e dai DDT di quel fornitore: [Come si carica un DDT da foto o PDF](/caricare-ddt-foto-pdf).
+- Se la fattura è già stata mandata in magazzino, **Uso della fattura** è bloccato e non si può più cambiare.
+- Nella pagina del fornitore, in [Fornitori](https://www.qubisoftware.com/dashboard/orders/suppliers), la scheda **Riconciliazione** riassume le fatture di riepilogo degli ultimi 12 mesi.

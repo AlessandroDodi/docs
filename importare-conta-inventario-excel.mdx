@@ -1,0 +1,70 @@
+---
+title: "Come si importa la conta dell'inventario da Excel"
+description: "Scarichi il modello Excel con tutti gli articoli della sede, scrivi le quantità contate e lo ricarichi: Qubi aggiorna le giacenze di tutte le righe compilate in una volta."
+keywords: ["come importo l'inventario da excel", "importare la conta da excel", "caricare inventario da file", "template inventario excel", "modello excel conta inventario", "Nonostante ho usato il vostro template mi dice importazione riuscita ma nn vedo i prodotti nell'inventario", "inventario iniziale da excel", "caricare le giacenze da un foglio", "cosa scrivo nella colonna motivo", "importa excel conta"]
+noindex: true
+---
+
+Se preferisci contare con un foglio in mano, o hai tante righe da aggiornare, puoi fare la conta in Excel. Qubi ti prepara il modello con tutti gli articoli della sede e le quantità che conosce: tu aggiungi quelle contate e ricarichi il file.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/inventory/count" horizontal />
+
+## Scaricare il modello
+
+<Steps>
+  <Step>
+    Apri [Conta](https://www.qubisoftware.com/dashboard/inventory/count), con la sede giusta selezionata, e premi **Importa Excel**.
+
+    <Frame caption="Il pulsante Importa Excel in alto a destra nella Conta">
+      <img src="/images/importare-conta-inventario-excel/pulsante-importa-excel-1600x307-09072d79.webp" alt="Il pulsante Importa Excel in alto a destra nella Conta" width="1600" height="307" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Scarica template Excel (.xlsx)**: scarichi un file con una riga per ogni confezione di ogni articolo.
+
+    <Frame caption="La finestra Importa Conta Inventario da Excel, con il pulsante per scaricare il modello">
+      <img src="/images/importare-conta-inventario-excel/finestra-importa-1312x1064-88bc86ea.webp" alt="La finestra Importa Conta Inventario da Excel, con il pulsante per scaricare il modello" width="1312" height="1064" />
+    </Frame>
+  </Step>
+</Steps>
+
+## Compilare il file
+
+<Steps>
+  <Step>
+    Apri il file. Le prime colonne, da **Nome prodotto** a **Quantità attuale (grammi)**, le ha già compilate Qubi e non si toccano.
+  </Step>
+  <Step>
+    Scrivi quello che hai contato in **Quantità reale (pezzi)**, cioè il numero di confezioni, oppure in **Quantità reale (grammi)**. Se le compili tutte e due, vale quella in grammi.
+  </Step>
+  <Step>
+    Scegli il **Motivo** dal menu a tendina della cella: è obbligatorio su ogni riga in cui hai scritto una quantità.
+  </Step>
+  <Step>
+    Lascia vuote le righe che non hai contato e salva il file senza cambiargli formato.
+  </Step>
+</Steps>
+
+## Caricare il file
+
+<Steps>
+  <Step>
+    Torna in [Conta](https://www.qubisoftware.com/dashboard/inventory/count), premi di nuovo **Importa Excel** e trascina il file nel riquadro, oppure cliccalo per sceglierlo dal computer.
+  </Step>
+  <Step>
+    Premi **Importa Excel**.
+  </Step>
+  <Step>
+    Leggi il riepilogo **Importazione completata**: **Righe lette**, **Righe applicate**, **Righe saltate (vuote)** e **Righe con errore**. Per ogni riga con errore Qubi ti scrive il numero di riga, il prodotto e cosa non va.
+  </Step>
+</Steps>
+
+<Note>
+  Vengono aggiornate solo le righe in cui hai scritto una quantità reale. Se il riepilogo dice che le righe applicate sono zero, controlla di aver compilato le colonne **Quantità reale** e **Motivo**, non quelle della quantità attuale.
+</Note>
+
+## Buono a sapersi
+
+- Il modello vale per la sede da cui lo scarichi: per un'altra sede scaricane uno nuovo.
+- Usa sempre un modello appena scaricato, così le quantità attuali sono quelle di oggi.
+- Le differenze importate le ritrovi nello [Storico](https://www.qubisoftware.com/dashboard/inventory/movements), come quelle fatte a mano: [come si fa la conta dell'inventario](/fare-conta-inventario).

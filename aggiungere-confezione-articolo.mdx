@@ -1,0 +1,84 @@
+---
+title: "Come si aggiunge una confezione a un articolo"
+description: "La confezione dice a Qubi in che formato compri un articolo: vaschetta da 500 g, bottiglia da 75 cl, cartone da 6. Si aggiunge dalla scheda dell'articolo, in «Fornitori & Packaging»."
+keywords: ["come aggiungo una confezione a un articolo", "aggiungi imballaggio", "come inserisco il formato di un prodotto", "cartone da 6 bottiglie come lo scrivo", "cos'è l'imballaggio", "pezzatura", "grammi per pezzo cosa metto", "come modifico una confezione", "come elimino una confezione sbagliata", "non mi prende il prezzo al chilo cosa devo fare", "agiungere confezione"]
+noindex: true
+---
+
+La confezione, che in Qubi trovi come **Imballaggio**, è il formato in cui compri un articolo: la vaschetta da 500 g, la bottiglia da 75 cl, il cartone da 6. Serve per ordinare, per caricare il magazzino e per calcolare il prezzo al chilo dal prezzo della confezione. Un articolo può averne quante ne vuoi.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/articles" horizontal />
+
+## Aggiungere una confezione
+
+<Steps>
+  <Step>
+    Apri [Articoli](https://www.qubisoftware.com/dashboard/products/articles), clicca l'articolo e vai sulla scheda **Fornitori & Packaging**.
+  </Step>
+  <Step>
+    Nella sezione **Imballaggi** premi **Aggiungi imballaggio**.
+
+    <Frame caption="La sezione «Imballaggi» nella scheda di un articolo, con il pulsante «Aggiungi imballaggio»">
+      <img src="/images/aggiungere-confezione-articolo/pulsante-imballaggio-1600x682-f64af68e.webp" alt="La sezione «Imballaggi» nella scheda di un articolo, con il pulsante «Aggiungi imballaggio»" width="1600" height="682" />
+    </Frame>
+  </Step>
+  <Step>
+    In **Descrizione** scrivi come chiami la confezione: «Vaschetta», «Bottiglia», «Sacco».
+  </Step>
+  <Step>
+    Scegli l'**Unità** e scrivi la **Quantità** che la confezione contiene: per una vaschetta da 500 g, unità `g` e quantità `500`. Le unità che puoi scegliere dipendono dall'unità di riferimento dell'articolo: grammi e chili per quello che si pesa, millilitri, centilitri e litri per i liquidi, pezzi per quello che si conta.
+
+    <Frame caption="La finestra «Aggiungi Imballaggio»: descrizione, unità e quantità">
+      <img src="/images/aggiungere-confezione-articolo/finestra-imballaggio-1312x660-59d619a5.webp" alt="La finestra «Aggiungi Imballaggio»: descrizione, unità e quantità" width="1312" height="660" />
+    </Frame>
+  </Step>
+  <Step>
+    Controlla l'**Anteprima descrizione completa**, che compare mentre scrivi: è il nome con cui la confezione apparirà in ordini, fatture e magazzino, per esempio «Vaschetta (500 g)».
+  </Step>
+  <Step>
+    Se vuoi, carica una foto della confezione, poi premi **Salva**.
+  </Step>
+</Steps>
+
+<Tip>
+  Per gli articoli a pezzi compare anche **Grammi per pezzo**. Il magazzino conta i pezzi anche senza, ma il peso serve per usare la confezione in ricetta e per avere il prezzo al chilo: mettilo solo se lo conosci davvero.
+</Tip>
+
+## Aggiungere un cartone o una cassa
+
+Quando compri più confezioni insieme, crea prima la confezione singola e poi quella che la contiene.
+
+<Steps>
+  <Step>
+    Aggiungi la confezione singola, per esempio «Bottiglia» da 75 cl.
+  </Step>
+  <Step>
+    Premi di nuovo **Aggiungi imballaggio** e scrivi la descrizione del collo: «Cartone».
+  </Step>
+  <Step>
+    In **Unità** scegli, in fondo all'elenco, la confezione singola che hai appena creato.
+  </Step>
+  <Step>
+    In **Quantità** scrivi quante ne contiene, per esempio `6`, e premi **Salva**: ottieni un cartone da 6 bottiglie e Qubi sa che sono 4,5 litri.
+  </Step>
+</Steps>
+
+## Modificare o togliere una confezione
+
+<Steps>
+  <Step>
+    Nella riga della confezione premi la matita per correggere descrizione, unità o quantità.
+  </Step>
+  <Step>
+    Se hai cambiato il peso e in magazzino ci sono lotti caricati con quella confezione e mai usati, spunta la casella **Aggiorna anche … lotti in magazzino**: resta lo stesso numero di confezioni e lo stesso valore, cambiano i grammi in giacenza.
+  </Step>
+  <Step>
+    Premi il cestino per archiviare una confezione che non usi più: non verrà più proposta nei nuovi ordini e carichi, mentre quelli passati restano come sono. Le confezioni archiviate le rivedi con **Mostra archiviati**.
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- Senza almeno una confezione non puoi aggiungere un fornitore con il suo prezzo: il prezzo è sempre quello di una confezione. Vedi [Come si aggiungono fornitore e prezzo a un articolo](/aggiungere-fornitore-prezzo-articolo).
+- Se la quantità sembra fuori scala (una vaschetta da 500 kg), Qubi ti chiede di controllarla o di confermare che è giusta prima di salvare.
+- Correggere la quantità di una confezione cambia il significato dei prezzi già registrati su quella confezione: se il formato è cambiato davvero, aggiungine una nuova invece di modificare la vecchia.

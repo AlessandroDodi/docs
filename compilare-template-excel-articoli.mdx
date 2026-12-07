@@ -1,0 +1,64 @@
+---
+title: "Come si compila il template Excel degli articoli"
+description: "Colonna per colonna, cosa scrivere nel template Excel per importare gli articoli: quali campi sono obbligatori, come indicare la confezione e che valori accetta ogni menu."
+keywords: ["come compilo il file excel degli articoli", "cosa scrivo nelle colonne del template", "quali colonne sono obbligatorie nel file articoli", "grammi per pezzo cosa devo mettere", "numero pezzi e quantità che differenza c'è", "come scrivo la confezione nel file excel", "che unità posso usare nel template", "campi obbligatori mancanti", "valore non valido excel articoli", "template import prodotti", "come scrivo un cartone da 6 bottiglie nel file"]
+noindex: true
+---
+
+Il template Excel degli articoli ha venti colonne, ma quelle obbligatorie sono poche: categoria, nome, fornitore, prezzo, IVA e confezione. Ogni riga del file diventa un articolo con la sua confezione e il suo prezzo d'acquisto. Qui trovi cosa scrivere in ogni colonna.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/articles" horizontal />
+
+## Scaricare il template
+
+<Steps>
+  <Step>
+    Apri [Articoli](https://www.qubisoftware.com/dashboard/products/articles), premi **Importa articoli** e scegli **Da Excel**.
+  </Step>
+  <Step>
+    Premi **Scarica template Excel (.xlsx)**: si scarica il file `template-import-prodotti.xlsx`.
+
+    <Frame caption="Il link «Scarica template Excel (.xlsx)» nella finestra di importazione">
+      <img src="/images/compilare-template-excel-articoli/scarica-template-1312x840-71ab1f6d.webp" alt="Il link «Scarica template Excel (.xlsx)» nella finestra di importazione" width="1312" height="840" />
+    </Frame>
+  </Step>
+  <Step>
+    Apri il file: nel foglio **Import prodotti** la prima riga ha i nomi delle colonne, le quattro righe sotto sono esempi da cui copiare. Non cambiare i nomi né l'ordine delle colonne.
+  </Step>
+</Steps>
+
+## Compilare una riga
+
+<Steps>
+  <Step>
+    Scegli la **Categoria** dal menu della cella: `Ingrediente`, `Bevanda`, `Utensile` o `No food`. La **Sottocategoria** è libera: se non esiste ancora, Qubi la crea.
+  </Step>
+  <Step>
+    Scrivi il **Nome** dell'articolo. Lo **SKU** è il tuo codice interno e puoi lasciarlo vuoto.
+  </Step>
+  <Step>
+    Scrivi il **Fornitore** da cui lo compri, il **Prezzo senza IVA** della confezione e la **Percentuale IVA** (`4`, `5`, `10` o `22`). Nel **Codice Prodotto** metti il codice articolo del fornitore, se lo conosci: serve a riconoscere le righe delle sue fatture.
+  </Step>
+  <Step>
+    Descrivi la confezione con **Quantità** e **Unità** (`g`, `kg`, `ml`, `l` o `pezzo`): una vaschetta da 500 g è Quantità `500` e Unità `g`. In **Nome Confezione** scrivi come la chiami («Vaschetta», «Bottiglia», «Cassa»).
+  </Step>
+  <Step>
+    Se compri più confezioni insieme, scrivi quante sono in **Numero Pezzi**: un cartone da 6 bottiglie da 1 l è Numero Pezzi `6`, Quantità `1`, Unità `l`. Se la confezione è singola lascia `1`.
+  </Step>
+  <Step>
+    Se l'**Unità** è `pezzo`, compila anche **Grammi per Pezzo** con il peso di un pezzo: serve per usare l'articolo in ricetta e avere il prezzo al chilo.
+  </Step>
+  <Step>
+    Completa, se vuoi, le colonne facoltative: **Stato Conservazione** (`Fresco`, `Freschissimo`, `Surgelato`, `Stabilizzato`, `Congelato`, `Gelo`, `Secco`), **Shelf Life (giorni)**, **Scorta Minima (g)** e **Scorta Massima (g)** in grammi, **Note**, **Giacenza Iniziale** e **Immagine** (il link a una foto).
+  </Step>
+</Steps>
+
+<Tip>
+  Scrivi i prezzi come nelle righe di esempio, con il punto per i decimali: `4.50`. Il prezzo è quello dell'intera confezione descritta nella riga, IVA esclusa.
+</Tip>
+
+## Buono a sapersi
+
+- Le colonne **Categoria**, **Nome**, **Fornitore**, **Prezzo senza IVA**, **Percentuale IVA**, **Quantità** e **Unità** sono obbligatorie. Se ne lasci vuota una, al momento dell'importazione Qubi ti dice quale, con il numero della riga, e aspetta che tu la corregga prima di importare.
+- Lo stesso articolo comprato da due fornitori, o in due confezioni, va su due righe con lo stesso **Nome**: per farle entrare tutte e due attiva **Sovrascrivi dati esistenti**, come spiegato in [Come si aggiornano gli articoli da Excel](/aggiornare-articoli-da-excel).
+- Quando il file è pronto, cancella le righe di esempio e importalo: [Come si importano gli articoli da Excel](/importare-articoli-da-excel).

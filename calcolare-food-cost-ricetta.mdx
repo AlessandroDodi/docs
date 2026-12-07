@@ -1,0 +1,75 @@
+---
+title: "Come si calcola il food cost di un piatto"
+description: "Scrivi la ricetta con ingredienti e quantità, metti porzioni e prezzo di vendita: Qubi calcola da solo food cost e margine con i prezzi delle tue fatture."
+keywords: ["come calcolare il food cost", "come calcolo il food cost di un piatto", "food cost", "quanto mi costa un piatto", "costo di una ricetta", "dove vedo il food cost", "come faccio a sapere il costo di una porzione", "calcolo foodcost", "food cost in percentuale", "quanto guadagno su un piatto", "il costo della ricetta si aggiorna da solo"]
+noindex: true
+---
+
+Il **food cost** è quanto ti costano gli ingredienti di un piatto. In Qubi non lo calcoli a mano: scrivi la ricetta una volta, e il costo si aggiorna da solo ogni volta che una fattura porta un prezzo nuovo. Per vedere i costi serve un ruolo che abbia accesso ai costi delle ricette.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/recipes" horizontal />
+
+## Scrivere gli ingredienti
+
+<Steps>
+  <Step>
+    Apri [Ricette](https://www.qubisoftware.com/dashboard/products/recipes) e clicca il piatto. Se non c'è ancora, crealo con **Aggiungi ricetta**.
+  </Step>
+  <Step>
+    Vai nella scheda **Componenti** e premi **Aggiungi** per ogni ingrediente: scegli l'articolo e scrivi la **Quantità lorda (g)**, cioè quanto ne pesi prima di pulirlo.
+  </Step>
+  <Step>
+    Leggi la colonna **Costo tot. (i.e)**: è il costo di ogni ingrediente, IVA esclusa. In fondo, la riga **Totale** è il costo degli ingredienti di tutta la ricetta.
+
+    <Frame caption="La tabella dei componenti con il costo di ogni ingrediente e il totale">
+      <img src="/images/calcolare-food-cost-ricetta/costo-ingredienti-1600x1240-d3f30f5b.webp" alt="La tabella dei componenti con il costo di ogni ingrediente e il totale" width="1600" height="1240" />
+    </Frame>
+  </Step>
+</Steps>
+
+## Mettere porzioni e prezzo di vendita
+
+<Steps>
+  <Step>
+    Nella scheda **Info**, alla voce **Dettagli Ricetta**, premi **Modifica**.
+  </Step>
+  <Step>
+    Scrivi le **Porzioni** che escono dalla ricetta e il prezzo a cui vendi il piatto: basta il **Prezzo di vendita (i.i)**, quello del menu, con la sua **IVA (%)**.
+
+    <Frame caption="La finestra «Modifica Dettagli Ricetta» con prezzo, IVA e porzioni">
+      <img src="/images/calcolare-food-cost-ricetta/porzioni-e-prezzo-1312x1540-84f5f88b.webp" alt="La finestra «Modifica Dettagli Ricetta» con prezzo, IVA e porzioni" width="1312" height="1540" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Salva**.
+  </Step>
+</Steps>
+
+## Leggere food cost e margine
+
+<Steps>
+  <Step>
+    Apri la scheda **Panoramica**. La voce **Food Cost (i.e.)** è il costo degli ingredienti in euro.
+  </Step>
+  <Step>
+    Guarda **Composizione del Prezzo**: la barra divide il prezzo netto del piatto in **Food Cost**, **Generali** e **Margine**, ognuno in percentuale. Quella del food cost è la percentuale che cerchi.
+
+    <Frame caption="La scheda Panoramica: il food cost in euro e la composizione del prezzo in percentuale">
+      <img src="/images/calcolare-food-cost-ricetta/food-cost-panoramica-1600x1240-a46c3f90.webp" alt="La scheda Panoramica: il food cost in euro e la composizione del prezzo in percentuale" width="1600" height="1240" />
+    </Frame>
+  </Step>
+  <Step>
+    Se la ricetta fa più di una porzione, premi **Filtri** e alla voce **Vista** scegli **Per porzione**: vedi il costo di un piatto invece di quello di tutta la preparazione.
+  </Step>
+</Steps>
+
+<Note>
+  Il conto che fa Qubi è questo: per ogni ingrediente, quantità lorda per prezzo al chilo. Usa la quantità lorda perché lo scarto lo hai pagato anche tu.
+</Note>
+
+## Buono a sapersi
+
+- I prezzi arrivano dalle fatture dei fornitori: quando un ingrediente aumenta, il food cost dei piatti che lo usano cambia da solo. Vedi [Come si carica una fattura su Qubi](/importare-fattura-xml).
+- Se un ingrediente segna 0,00 € e nella colonna **Prezzo rif. (i.e.)** ha due trattini, il suo articolo non ha ancora un prezzo d'acquisto: arriva con la prima fattura, oppure lo scrivi tu dalla pagina [Articoli](https://www.qubisoftware.com/dashboard/products/articles).
+- Per pulitura, cottura e resa, vedi [Come si gestiscono scarto e resa in una ricetta](/scarto-e-resa-ricetta).
+- Per decidere il prezzo giusto, vedi [Come si imposta prezzo di vendita e margine di una ricetta](/prezzo-vendita-e-margine-ricetta).

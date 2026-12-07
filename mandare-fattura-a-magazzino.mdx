@@ -1,0 +1,78 @@
+---
+title: "Come si manda una fattura in magazzino"
+description: "Quando tutte le righe di una fattura sono collegate, con «Crea Ordine» carichi la sua merce in magazzino. La colonna Inventario ti dice quali fatture sono già state caricate."
+keywords: ["come carico il magazzino dalla fattura", "cosa vuol dire inventario no", "la fattura non ha caricato il magazzino", "mandare la fattura in inventario", "crea ordine da fattura", "non vedo crea ordine", "le fatture caricano il magazzino da sole", "ho caricato la merce due volte", "caricare la merce dalla fattura", "fattura in magazino", "inventario sì"]
+noindex: true
+---
+
+Una fattura dice quanto hai speso, ma può anche caricare il magazzino: Qubi ne fa un ordine già ricevuto e mette a scorta la merce delle sue righe. Serve quando la merce non l'hai già caricata in un altro modo, con un ordine o con un DDT.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/invoices/invoices" horizontal />
+
+## Capire se una fattura è già in magazzino
+
+<Steps>
+  <Step>
+    Apri [Fatture](https://www.qubisoftware.com/dashboard/invoices/invoices) e guarda la colonna **Inventario**.
+
+    <Frame caption="La colonna Inventario nell'elenco delle fatture">
+      <img src="/images/mandare-fattura-a-magazzino/colonna-inventario-1600x525-6cc02f29.webp" alt="La colonna Inventario nell'elenco delle fatture" width="1600" height="525" />
+    </Frame>
+  </Step>
+  <Step>
+    Leggi l'etichetta: **Sì** vuol dire che la fattura è stata trasformata in un ordine ricevuto e le quantità sono in magazzino. Accanto trovi il numero dell'ordine.
+  </Step>
+  <Step>
+    Non preoccuparti di un **No**: vuol dire solo che questa fattura non ha caricato il magazzino. Se la merce l'hai ricevuta con un ordine fatto dal carrello o caricando il DDT, il magazzino è già aggiornato e non devi fare altro.
+  </Step>
+</Steps>
+
+<Warning>
+  Manda in magazzino una fattura solo se la sua merce non è già entrata con un ordine o con un DDT: altrimenti la carichi due volte.
+</Warning>
+
+## Caricare il magazzino da una fattura
+
+<Steps>
+  <Step>
+    Collega tutte le righe della fattura: accanto al numero deve esserci la spunta verde. Finché resta **da collegare**, la voce per caricare non compare.
+  </Step>
+  <Step>
+    Premi i tre puntini in fondo alla riga e scegli **Crea Ordine**.
+
+    <Frame caption="Il menu dei tre puntini di una fattura tutta collegata, con la voce «Crea Ordine»">
+      <img src="/images/mandare-fattura-a-magazzino/menu-crea-ordine-1600x1000-9bead0a0.webp" alt="Il menu dei tre puntini di una fattura tutta collegata, con la voce «Crea Ordine»" width="1600" height="1000" />
+    </Frame>
+  </Step>
+  <Step>
+    Controlla **Data carico magazzino**: Qubi propone la data della fattura. Cambiala se la merce è arrivata in un giorno diverso.
+
+    <Frame caption="La finestra «Crea Ordine da Fattura» con la data di carico del magazzino">
+      <img src="/images/mandare-fattura-a-magazzino/finestra-1200x702-39610cfd.webp" alt="La finestra «Crea Ordine da Fattura» con la data di carico del magazzino" width="1200" height="702" />
+    </Frame>
+  </Step>
+  <Step>
+    Scegli la sede in **Seleziona Sede**, se ne hai più di una.
+  </Step>
+  <Step>
+    Premi **Conferma**: Qubi crea l'ordine nello stato **Ricevuto** e carica gli articoli in magazzino. Nell'elenco, **Inventario** diventa **Sì**.
+  </Step>
+</Steps>
+
+## Farlo fare a Qubi
+
+<Steps>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings?tab=general&sezione=automazioni), alla scheda **Automazioni**.
+  </Step>
+  <Step>
+    Accendi **Manda le fatture a magazzino**: da quel momento, appena tutte le righe di una fattura sono collegate, Qubi crea l'ordine e carica il magazzino senza chiedertelo.
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- **Crea Ordine** c'è solo per le fatture che riguardano la merce, come quelle in **Materie Prime**. Non compare sulle note di credito.
+- Per collegare le righe che mancano: [Come si collegano le righe di una fattura agli articoli](/collegare-righe-fattura-articoli).
+- Se ricevi la merce con il DDT, caricalo appena arriva: [Come si carica un DDT da foto o PDF](/caricare-ddt-foto-pdf).
+- Tutte le automazioni sono spiegate in [Come si sceglie cosa fa Qubi da solo](/scegliere-cosa-fa-qubi-da-solo).

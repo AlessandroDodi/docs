@@ -1,0 +1,72 @@
+---
+title: "Come si aggiungono fornitore e prezzo a un articolo"
+description: "Dalla scheda dell'articolo colleghi il fornitore da cui lo compri, la confezione e il prezzo d'acquisto: Qubi calcola da solo il prezzo al chilo e lo usa per il costo delle ricette."
+keywords: ["come aggiungo il prezzo a un articolo", "come collego un fornitore a un articolo", "aggiungi fornitore", "dove metto il prezzo di acquisto", "prezzo listino e sconto", "cosa vuol dire i.e e i.i", "non mi prende il prezzo al chilo cosa devo fare", "lo stesso articolo da due fornitori", "prezzo diverso per ogni sede", "codice articolo fornitore a cosa serve", "cambiare il prezo di un articolo"]
+noindex: true
+---
+
+Il prezzo d'acquisto di un articolo sta sempre insieme a un fornitore e a una confezione: «Latteria Alpina, vaschetta da 500 g, 4,50 €». Da lì Qubi ricava il prezzo al chilo, che entra nel costo delle ricette, nel valore del magazzino e negli ordini. Prima di cominciare l'articolo deve avere almeno una confezione.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/articles" horizontal />
+
+## Aggiungere fornitore e prezzo
+
+<Steps>
+  <Step>
+    Apri [Articoli](https://www.qubisoftware.com/dashboard/products/articles), clicca l'articolo e vai sulla scheda **Fornitori & Packaging**.
+  </Step>
+  <Step>
+    Nella sezione **Fornitori** premi **Aggiungi Fornitore**.
+  </Step>
+  <Step>
+    In **Sedi** controlla per quali sedi vale il prezzo: Qubi propone già le tue sedi, togli quelle in cui il prezzo è diverso.
+  </Step>
+  <Step>
+    Scegli il **Fornitore** e l'**Imballaggio**, cioè la confezione a cui si riferisce il prezzo.
+  </Step>
+  <Step>
+    Scrivi il **Codice Articolo Fornitore**, se lo conosci: è il codice che il fornitore usa in bolla e in fattura, e aiuta Qubi a riconoscere le sue righe.
+  </Step>
+  <Step>
+    Scrivi il prezzo della confezione, IVA esclusa, in **Prezzo (i.e)** e controlla l'**IVA (%)**: il **Prezzo (i.i)**, IVA inclusa, si calcola da solo. Se parti dal listino, compila **Prezzo listino (i.e)** e **Sconto %**: il prezzo netto lo calcola Qubi.
+
+    <Frame caption="La finestra «Aggiungi Fornitore» con sede, fornitore, imballaggio e prezzi">
+      <img src="/images/aggiungere-fornitore-prezzo-articolo/finestra-fornitore-1312x1164-d671176b.webp" alt="La finestra «Aggiungi Fornitore» con sede, fornitore, imballaggio e prezzi" width="1312" height="1164" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Aggiungi**. Il fornitore compare nella tabella con il prezzo della confezione e il prezzo al chilo, al litro o al pezzo.
+
+    <Frame caption="La tabella «Fornitori» nella scheda dell'articolo, con il prezzo al chilo calcolato">
+      <img src="/images/aggiungere-fornitore-prezzo-articolo/tabella-fornitori-1600x1240-355fb7f4.webp" alt="La tabella «Fornitori» nella scheda dell'articolo, con il prezzo al chilo calcolato" width="1600" height="1240" />
+    </Frame>
+  </Step>
+</Steps>
+
+<Note>
+  Il fornitore deve già esistere: se non lo trovi nell'elenco, crealo prima in [Fornitori](https://www.qubisoftware.com/dashboard/orders/suppliers).
+</Note>
+
+## Cambiare un prezzo
+
+<Steps>
+  <Step>
+    Nella riga del fornitore premi la matita: si apre **Modifica Fornitore**.
+  </Step>
+  <Step>
+    Correggi il prezzo, lo sconto o l'IVA e premi **Aggiorna**.
+  </Step>
+  <Step>
+    Se lo stesso prodotto arriva in fattura con più codici, aggiungili con **Aggiungi altro codice fornitore** e **Aggiungi codice**.
+  </Step>
+  <Step>
+    Per togliere il fornitore dall'articolo premi il cestino nella sua riga.
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- Lo stesso articolo può avere più fornitori e più confezioni: aggiungi una riga per ogni combinazione e confronta i prezzi al chilo.
+- Ogni modifica finisce nello storico: Come si legge lo storico prezzi di un articolo.
+- Se il prezzo al chilo non compare o è strano, controlla la confezione: quantità, unità e, per gli articoli a pezzi, i grammi per pezzo. Vedi [Come si aggiunge una confezione a un articolo](/aggiungere-confezione-articolo).
+- Un codice articolo fornitore può stare su un solo articolo: se Qubi ti dice che è già usato, cerca l'altro articolo e controlla se è un doppione.

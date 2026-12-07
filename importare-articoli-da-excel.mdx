@@ -1,0 +1,71 @@
+---
+title: "Come si importano gli articoli da Excel"
+description: "Con un solo file Excel carichi tutti gli articoli insieme, con fornitore, confezione e prezzo: scarichi il template, lo compili e lo importi dalla pagina Articoli."
+keywords: ["come importo gli articoli da excel", "importare articoli da excel", "carico gli articoli con un file", "importa articoli csv", "dove scarico il template excel degli articoli", "posso caricare tutti gli ingredienti insieme", "il sistema non importa gli articolo da foglio excel", "ho un file con tutti i miei prodotti come lo carico", "import massivo articoli", "caricare il listino in excel", "tracciato record articoli"]
+noindex: true
+---
+
+Se hai già un elenco dei tuoi prodotti, non serve inserirli uno per uno: li scrivi nel template Excel di Qubi e li importi tutti insieme. Per ogni riga Qubi crea l'articolo, il fornitore se non c'è ancora, la confezione e il prezzo d'acquisto. Serve un ruolo che possa importare gli articoli.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/articles" horizontal />
+
+## Importare il file
+
+<Steps>
+  <Step>
+    Apri [Articoli](https://www.qubisoftware.com/dashboard/products/articles), premi **Importa articoli** in alto a destra e scegli **Da Excel**.
+
+    <Frame caption="Il menu «Importa articoli» con la voce «Da Excel»">
+      <img src="/images/importare-articoli-da-excel/menu-da-excel-1600x589-8c487931.webp" alt="Il menu «Importa articoli» con la voce «Da Excel»" width="1600" height="589" />
+    </Frame>
+  </Step>
+  <Step>
+    Nella finestra **Importa Articoli da CSV** premi **Scarica template Excel (.xlsx)**: è il file con le colonne già pronte e quattro righe di esempio.
+  </Step>
+  <Step>
+    Compila il template con i tuoi articoli, una riga per articolo, e salvalo. Come si riempiono le colonne è spiegato in [Come si compila il template Excel degli articoli](/compilare-template-excel-articoli).
+  </Step>
+  <Step>
+    Torna nella finestra e trascina il file nel riquadro, oppure cliccaci sopra per sceglierlo dal computer. Vanno bene il template **.xlsx** e i file **.csv** con le stesse colonne.
+  </Step>
+  <Step>
+    Se hai più sedi, scegli la **Sede di Destinazione**: è la sede a cui vengono assegnati articoli, prezzi e giacenza iniziale.
+  </Step>
+  <Step>
+    Premi **Importa Articoli** e aspetta il riepilogo.
+
+    <Frame caption="La finestra di importazione: il link del template, il riquadro del file e il pulsante «Importa Articoli»">
+      <img src="/images/importare-articoli-da-excel/finestra-importa-1312x1302-8cbe5542.webp" alt="La finestra di importazione: il link del template, il riquadro del file e il pulsante «Importa Articoli»" width="1312" height="1302" />
+    </Frame>
+  </Step>
+</Steps>
+
+<Warning>
+  Prima di importare cancella dal template le quattro righe di esempio (Zucca Hokkaido, Coca-Cola Lattina, Detersivo Piatti, Pentola Acciaio Inox 24cm): altrimenti entrano anche loro tra i tuoi articoli.
+</Warning>
+
+## Leggere il riepilogo
+
+<Steps>
+  <Step>
+    Se nel file manca un dato obbligatorio, l'importazione non parte e in rosso leggi quale: per esempio «Riga 5: il campo "Fornitore" è obbligatorio.». Correggi la cella, salva e premi di nuovo **Importa Articoli**.
+  </Step>
+  <Step>
+    A importazione finita la finestra mostra **Importazione completata con successo!** con i conteggi: articoli creati, articoli aggiornati, fornitori creati, confezioni create e articoli già esistenti ignorati.
+  </Step>
+  <Step>
+    Se qualche riga non è entrata, sotto trovi l'elenco delle **righe con errori**, con il numero della riga e il motivo. Le altre righe sono state importate lo stesso.
+  </Step>
+  <Step>
+    Correggi nel file le righe segnalate e importalo di nuovo: gli articoli già entrati vengono riconosciuti dal nome e ignorati, quindi non si creano doppioni.
+  </Step>
+  <Step>
+    Premi **Chiudi**: i nuovi articoli sono nell'elenco.
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- Un articolo con lo stesso nome di uno che hai già viene ignorato. Per aggiornarlo dal file leggi [Come si aggiornano gli articoli da Excel](/aggiornare-articoli-da-excel).
+- Nella stessa importazione puoi caricare anche le quantità che hai in magazzino: vedi [Come si carica la giacenza iniziale da Excel](/caricare-giacenza-iniziale-da-excel).
+- I fornitori creati dall'importazione li ritrovi in [Fornitori](https://www.qubisoftware.com/dashboard/orders/suppliers), da completare con contatti e giorni di consegna.

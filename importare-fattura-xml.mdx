@@ -1,0 +1,69 @@
+---
+title: "Come si carica una fattura su Qubi"
+description: "Le fatture dei fornitori le carichi tu in XML, oppure arrivano da sole dal cassetto fiscale: ecco come si fa in tutti e due i modi."
+keywords: ["come importo una fattura", "come importo una fatttura", "carica fattura", "caricare le fatture", "importare xml", "importare un file p7m", "posso caricare più fatture insieme", "come metto dentro le fatture", "devo inserire le fatture a mano?", "come collego il cassetto fiscale", "le fatture arrivano da sole?"]
+noindex: true
+---
+
+Le fatture dei fornitori entrano in Qubi in due modi: **le carichi tu**, una alla volta o tante insieme in uno ZIP, oppure **arrivano da sole** dal cassetto fiscale dell'Agenzia delle Entrate. Da ogni fattura Qubi legge fornitore, righe, quantità e prezzi, e con quelli tiene aggiornato il costo dei tuoi articoli.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/invoices/invoices" horizontal />
+
+## Caricare una fattura a mano
+
+<Steps>
+  <Step>
+    Apri **Fatture** dal menu a sinistra e premi **Importa fattura in XML**, in alto a destra.
+
+    <Frame caption="Il pulsante «Importa fattura in XML» nella pagina Fatture">
+      <img src="/images/importare-fattura-xml/pulsante-importa-1600x1000-4a7b3d86.webp" alt="Il pulsante «Importa fattura in XML» nella pagina Fatture" width="1600" height="1000" />
+    </Frame>
+  </Step>
+  <Step>
+    Se hai più sedi, scegli la **sede di importazione**. Poi trascina il file nel riquadro, oppure cliccaci sopra per sceglierlo dal computer, e premi **Carica**. Vanno bene i file **XML**, i **P7M** firmati e uno **ZIP** con più fatture dentro.
+
+    <Frame caption="La finestra «Carica Fattura XML o P7M»: il riquadro dove trascinare il file e il pulsante Carica">
+      <img src="/images/importare-fattura-xml/finestra-carica-1312x1390-905365a0.webp" alt="La finestra «Carica Fattura XML o P7M»: il riquadro dove trascinare il file e il pulsante Carica" width="1312" height="1390" />
+    </Frame>
+  </Step>
+  <Step>
+    Dopo qualche secondo la fattura compare nell'elenco, con fornitore, importo e scadenza già compilati. Cliccala per aprirla: sotto **Dettaglio Righe** trovi ogni riga con l'articolo a cui Qubi l'ha collegata. Quelle che non ha riconosciuto stanno sotto **Da collegare**.
+
+    <Frame caption="Il dettaglio di una fattura: le righe e il filtro «Da collegare»">
+      <img src="/images/importare-fattura-xml/dettaglio-fattura-1600x842-5d369fe1.webp" alt="Il dettaglio di una fattura: le righe e il filtro «Da collegare»" width="1600" height="842" />
+    </Frame>
+  </Step>
+</Steps>
+
+<Tip>
+  Con uno ZIP puoi chiudere la finestra subito: le fatture vengono importate una dopo l'altra e compaiono nell'elenco man mano.
+</Tip>
+
+## Farle arrivare da sole dal cassetto fiscale
+
+Collegando il cassetto fiscale non devi più scaricare né caricare niente: le fatture nuove arrivano in Qubi ogni giorno.
+
+<Steps>
+  <Step>
+    Vai in **Impostazioni**, apri **Integrazioni** e scegli la scheda **Cassetto fiscale**.
+  </Step>
+  <Step>
+    Accanto alla tua Partita IVA premi **Configura**.
+
+    <Frame caption="La scheda «Cassetto fiscale» nelle Impostazioni, con il pulsante Configura">
+      <img src="/images/importare-fattura-xml/cassetto-fiscale-1600x1000-79500db3.webp" alt="La scheda «Cassetto fiscale» nelle Impostazioni, con il pulsante Configura" width="1600" height="1000" />
+    </Frame>
+  </Step>
+  <Step>
+    Scegli il tipo di collegamento e inserisci le credenziali che usi per l'Agenzia delle Entrate (con Fisconline: codice fiscale, password e PIN), poi salva.
+  </Step>
+</Steps>
+
+<Note>
+  Serve la Partita IVA vera della sede: è quella con cui l'Agenzia delle Entrate ti riconosce. Se manca, Qubi te lo segnala in cima alla stessa pagina.
+</Note>
+
+## Dopo l'importazione
+
+- Le righe **da collegare** si sistemano dalla pagina [Collegamento](https://www.qubisoftware.com/dashboard/invoices/linking). Una riga collegata una volta, Qubi la riconosce da solo nelle fatture successive dello stesso fornitore.
+- Il costo delle ricette che usano quegli articoli si aggiorna da solo con i nuovi prezzi.

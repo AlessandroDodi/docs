@@ -1,0 +1,60 @@
+---
+title: "Come si carica il magazzino dalle fatture"
+description: "Quando le righe di una fattura sono collegate agli articoli, Qubi può caricare la merce in magazzino: da solo, con un'automazione, oppure quando lo decidi tu con Crea Ordine."
+keywords: ["come carico il magazzino dalle fatture", "le fatture caricano il magazzino da sole", "mandare la fattura a magazzino", "carico automatico da fattura", "perché la fattura non ha caricato il magazzino", "cosa vuol dire inventario no nelle fatture", "crea ordine da fattura", "caricare la merce quando arriva la fattura", "colonna inventario fatture", "fatture a magazzino"]
+noindex: true
+---
+
+La strada più comoda per tenere il magazzino aggiornato è far entrare la merce dalle fatture dei fornitori. Quando tutte le righe di una fattura sono collegate ai tuoi articoli, Qubi la trasforma in un ordine ricevuto e carica le quantità in magazzino. Puoi lasciarlo fare a Qubi oppure decidere tu, fattura per fattura.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/invoices/invoices" horizontal />
+
+## Farlo fare a Qubi
+
+<Steps>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings?tab=general), vai su **Generale** e poi sulla scheda **Automazioni**.
+  </Step>
+  <Step>
+    Accendi **Manda le fatture a magazzino**: da quel momento, ogni volta che tutte le righe di una fattura sono collegate, Qubi crea l'ordine e carica il magazzino senza chiedertelo.
+
+    <Frame caption="L'automazione Manda le fatture a magazzino nella scheda Automazioni">
+      <img src="/images/caricare-magazzino-dalle-fatture/automazione-fatture-1600x1036-c51be5d6.webp" alt="L'automazione Manda le fatture a magazzino nella scheda Automazioni" width="1600" height="1036" />
+    </Frame>
+  </Step>
+  <Step>
+    Se hai già fatture collegate che non sono ancora entrate in magazzino, accanto all'interruttore compare un pulsante per caricare quelle già collegate: aprilo, scegli la data in **Fatture dal** e premi **Carica in magazzino**.
+  </Step>
+</Steps>
+
+<Warning>
+  Se hai già fatto un inventario, carica solo le fatture arrivate dopo: la merce delle fatture più vecchie l'hai già contata, e finirebbe in giacenza due volte.
+</Warning>
+
+## Caricare una fattura alla volta
+
+<Steps>
+  <Step>
+    Apri [Fatture](https://www.qubisoftware.com/dashboard/invoices/invoices) e trova la fattura: deve avere tutte le righe collegate.
+  </Step>
+  <Step>
+    Apri il menu della riga, con i tre puntini a destra, e scegli **Crea Ordine**.
+  </Step>
+  <Step>
+    Controlla la **Data carico magazzino**: Qubi propone la data della fattura, cambiala se la merce è arrivata in un altro giorno.
+
+    <Frame caption="La finestra Crea Ordine da Fattura con la data di carico e la sede">
+      <img src="/images/caricare-magazzino-dalle-fatture/crea-ordine-da-fattura-1216x718-bbfbda8c.webp" alt="La finestra Crea Ordine da Fattura con la data di carico e la sede" width="1216" height="718" />
+    </Frame>
+  </Step>
+  <Step>
+    Scegli la sede in **Seleziona Sede** e premi **Conferma**: la merce entra nel magazzino di quella sede.
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- Nell'elenco delle [Fatture](https://www.qubisoftware.com/dashboard/invoices/invoices) la colonna **Inventario** dice **Sì** se la fattura ha già caricato il magazzino e **No** se non l'ha fatto.
+- **No** non è un errore se la merce è entrata da un'altra strada, per esempio da un ordine fatto dal carrello o da un DDT: in quel caso il magazzino l'ha già aggiornato l'ordine.
+- Nello [Storico](https://www.qubisoftware.com/dashboard/inventory/movements) i carichi da fattura hanno motivo **Ordine d'Acquisto** e, nella colonna **Ordine**, il numero dell'ordine.
+- Le fatture si caricano in Qubi così: [come si importa una fattura XML](/importare-fattura-xml).

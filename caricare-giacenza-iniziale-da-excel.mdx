@@ -1,0 +1,62 @@
+---
+title: "Come si carica la giacenza iniziale da Excel"
+description: "Mentre importi gli articoli da Excel puoi dire a Qubi anche quanta merce hai in magazzino: la colonna «Giacenza Iniziale» crea il carico nella sede che scegli."
+keywords: ["come carico la giacenza iniziale", "giacenza iniziale excel", "importare il magazzino da excel", "come metto le quantità che ho già in magazzino", "sede di destinazione import articoli", "partire con l'inventario già fatto", "caricare le rimanenze da file", "giacenza iniziale va in pezzi o in kg", "PERCHE NON INSERISCE IL PREZZO NELL INGREDIENTE INIZIALE CARICATO", "inventario iniziale da excel"]
+noindex: true
+---
+
+Se parti con il magazzino già pieno, non serve fare un carico per ogni articolo: nel file Excel con cui importi gli articoli c'è la colonna **Giacenza Iniziale**. Qubi crea per ogni riga un lotto con quella quantità, valorizzato al prezzo che hai scritto nella stessa riga.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/articles" horizontal />
+
+## Scrivere la giacenza nel file
+
+<Steps>
+  <Step>
+    Scarica e compila il template come spiegato in [Come si compila il template Excel degli articoli](/compilare-template-excel-articoli).
+  </Step>
+  <Step>
+    Nella colonna **Giacenza Iniziale** scrivi **quante confezioni** hai, non i chili: la confezione è quella descritta nella stessa riga. Se la riga è una cassa da 2 kg e in magazzino ne hai 5, scrivi `5`: Qubi carica 10 kg.
+  </Step>
+  <Step>
+    Se la riga ha **Numero Pezzi** maggiore di 1 (un cartone da 6 bottiglie), la giacenza si conta in cartoni interi.
+  </Step>
+  <Step>
+    Lascia vuota la cella per gli articoli che non hai in magazzino.
+  </Step>
+</Steps>
+
+## Importare nella sede giusta
+
+<Steps>
+  <Step>
+    Apri [Articoli](https://www.qubisoftware.com/dashboard/products/articles), premi **Importa articoli**, scegli **Da Excel** e carica il file.
+  </Step>
+  <Step>
+    In **Sede di Destinazione (Opzionale)** scegli la sede dove si trova la merce. Se la lasci vuota, Qubi usa la prima sede disponibile.
+
+    <Frame caption="Il campo «Sede di Destinazione» nella finestra di importazione">
+      <img src="/images/caricare-giacenza-iniziale-da-excel/sede-destinazione-1312x920-6b662fa7.webp" alt="Il campo «Sede di Destinazione» nella finestra di importazione" width="1312" height="920" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Importa Articoli**. Nel riepilogo, la riga **movimenti di magazzino creati** ti dice quanti carichi ha fatto.
+  </Step>
+  <Step>
+    Per controllare, apri uno degli articoli e vai sulla scheda **Movimenti**: trovi il carico con la nota **Importato con Excel** e la giacenza aggiornata.
+
+    <Frame caption="La scheda Movimenti di un articolo con il carico «Importato con Excel»">
+      <img src="/images/caricare-giacenza-iniziale-da-excel/movimenti-carico-1600x1240-31303b21.webp" alt="La scheda Movimenti di un articolo con il carico «Importato con Excel»" width="1600" height="1240" />
+    </Frame>
+  </Step>
+</Steps>
+
+<Note>
+  Il valore del magazzino parte dal **Prezzo senza IVA** della riga: è per questo che il prezzo è obbligatorio anche quando stai caricando solo le quantità.
+</Note>
+
+## Buono a sapersi
+
+- Ogni carico diventa un lotto con un numero che comincia per `IMP-` seguito dalla data: lo ritrovi in [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory).
+- Se hai merce in più sedi, fai un'importazione per sede, ognuna con la sua **Sede di Destinazione**. Dalla seconda in poi gli articoli esistono già: attiva **Sovrascrivi dati esistenti**, come spiegato in [Come si aggiornano gli articoli da Excel](/aggiornare-articoli-da-excel).
+- Ogni importazione con la **Giacenza Iniziale** compilata fa un nuovo carico: se reimporti lo stesso file per correggere altro, svuota prima quella colonna.

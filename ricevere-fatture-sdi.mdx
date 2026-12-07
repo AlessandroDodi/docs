@@ -1,0 +1,66 @@
+---
+title: "Come si ricevono le fatture dallo SDI"
+description: "Scegli SDI come tipo di collegamento e registra il codice destinatario di Qubi sul portale Fatture e Corrispettivi: le fatture nuove dei fornitori arrivano direttamente in Qubi."
+keywords: ["come ricevo le fatture dallo sdi", "qual è il codice destinatario di qubi", "codice univoco qubi", "non vedo le fatture importate dallo sdi", "collegare qubi al sistema di interscambio", "non ho le credenziali fisconline", "dove metto il codice destinatario", "posso tornare al mio vecchio gestionale", "le fatture vecchie arrivano con lo sdi", "codice destinatrio", "sdi"]
+noindex: true
+---
+
+Lo SDI è il Sistema di Interscambio dell'Agenzia delle Entrate: è lui che consegna ogni fattura elettronica al suo destinatario. Se gli dici di consegnare le tue a Qubi, le fatture dei fornitori arrivano in Qubi appena vengono emesse, senza credenziali da inserire.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/settings?tab=integrations" horizontal />
+
+## Scegliere SDI in Qubi
+
+<Steps>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings?tab=integrations), alla voce **Integrazioni**, scegli la scheda **Cassetto fiscale** e premi **Configura** accanto alla Partita IVA.
+  </Step>
+  <Step>
+    Scegli **SDI** in **Tipo di collegamento**.
+  </Step>
+  <Step>
+    Scrivi la **Ragione Sociale** della tua azienda, esattamente com'è registrata.
+  </Step>
+  <Step>
+    Scrivi il **Codice Fiscale Azienda**.
+
+    <Frame caption="La finestra del collegamento con SDI: ragione sociale e codice fiscale dell'azienda">
+      <img src="/images/ricevere-fatture-sdi/sdi-1200x1122-0659499f.webp" alt="La finestra del collegamento con SDI: ragione sociale e codice fiscale dell'azienda" width="1200" height="1122" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Salva**.
+  </Step>
+</Steps>
+
+## Registrare il codice destinatario di Qubi
+
+<Steps>
+  <Step>
+    Entra nel portale **Fatture e Corrispettivi** dell'Agenzia delle Entrate, all'indirizzo `ivaservizi.agenziaentrate.gov.it`, con SPID o con l'accesso che usi di solito. Se il portale ti chiede per conto di quale azienda vuoi operare, scegli quella che stai collegando.
+  </Step>
+  <Step>
+    Clicca il link **Registrazione dell'indirizzo telematico dove ricevere tutte le fatture elettroniche**.
+  </Step>
+  <Step>
+    Segnati il codice destinatario che trovi già impostato, se c'è: ti serve se un domani vuoi tornare indietro.
+  </Step>
+  <Step>
+    Scrivi nel campo del codice destinatario il codice di Qubi: `5NYCUR5`.
+  </Step>
+  <Step>
+    Salva e chiudi.
+  </Step>
+</Steps>
+
+<Warning>
+  Da questo momento lo SDI consegna a Qubi tutte le fatture dei tuoi fornitori, qualunque codice usino loro. Se prima arrivavano a un altro gestionale o al tuo commercialista, lì non arrivano più: avvisalo prima di cambiare.
+</Warning>
+
+## Buono a sapersi
+
+- Con lo SDI arrivano solo le fatture emesse dopo l'attivazione. Quelle di prima non si possono recuperare con questo collegamento: caricale tu, come spiega [Come si carica una fattura su Qubi](/importare-fattura-xml).
+- Puoi cambiare idea quando vuoi: rifai gli stessi passaggi sul portale e metti il codice destinatario di un altro gestionale. Non devi comunicare niente a Qubi.
+- Se smetti di usare Qubi, le fatture non tornano da sole dove arrivavano prima: devi rimettere tu il vecchio codice.
+- Gli stessi passaggi, con le schermate del portale, sono in [Come collegare il cassetto fiscale a Qubi](https://www.qubisoftware.com/tutorial/collegare-cassetto-fiscale).
+- Se hai le credenziali Fisconline puoi recuperare anche le fatture già emesse: [Come si collega il cassetto fiscale](/collegare-cassetto-fiscale).

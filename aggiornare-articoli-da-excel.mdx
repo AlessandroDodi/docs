@@ -1,0 +1,61 @@
+---
+title: "Come si aggiornano gli articoli da Excel"
+description: "Con l'opzione «Sovrascrivi dati esistenti» lo stesso file Excel aggiorna gli articoli che hai già: categoria, scorte, conservazione, nuove confezioni e nuovi prezzi."
+keywords: ["come aggiorno gli articoli da excel", "sovrascrivi dati esistenti cosa fa", "reimportare il file degli articoli", "aggiornare i prezzi da excel", "modificare tanti articoli insieme", "articoli già esistenti ignorati", "ho importato due volte lo stesso file", "cambiare categoria a tanti articoli con excel", "aggiungere un secondo fornitore da excel", "aggiornamento massivo articoli"]
+noindex: true
+---
+
+Quando importi un file Excel, Qubi riconosce dal nome gli articoli che hai già e di solito li lascia come sono. Attivando **Sovrascrivi dati esistenti** li aggiorna invece con quello che c'è nel file: è il modo più veloce per sistemare tanti articoli in una volta o aggiungere a tutti un nuovo fornitore.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/articles" horizontal />
+
+## Aggiornare gli articoli che hai già
+
+<Steps>
+  <Step>
+    Prepara il file con il template di Qubi: nella colonna **Nome** scrivi il nome dell'articolo identico a quello che vedi in [Articoli](https://www.qubisoftware.com/dashboard/products/articles). Maiuscole e minuscole non contano.
+  </Step>
+  <Step>
+    Compila la riga per intero, anche le colonne che non vuoi cambiare: **SKU**, **Note**, **Immagine**, **Scorta Minima (g)** e **Scorta Massima (g)** vengono riscritte con quello che trovano nel file.
+  </Step>
+  <Step>
+    Apri [Articoli](https://www.qubisoftware.com/dashboard/products/articles), premi **Importa articoli**, scegli **Da Excel** e carica il file.
+  </Step>
+  <Step>
+    Attiva l'interruttore **Sovrascrivi dati esistenti**.
+
+    <Frame caption="L'interruttore «Sovrascrivi dati esistenti» nella finestra di importazione">
+      <img src="/images/aggiornare-articoli-da-excel/interruttore-sovrascrivi-1312x1302-6f897f5a.webp" alt="L'interruttore «Sovrascrivi dati esistenti» nella finestra di importazione" width="1312" height="1302" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Importa Articoli**. Nel riepilogo, la riga **articoli aggiornati** ti dice quanti ne ha modificati.
+  </Step>
+</Steps>
+
+<Warning>
+  Con l'interruttore attivo una cella lasciata vuota svuota anche il dato in Qubi. Se non hai sotto mano lo SKU, la nota o la foto di un articolo, togli quella riga dal file e correggi l'articolo dalla sua scheda.
+</Warning>
+
+## Cosa cambia e cosa no
+
+<Steps>
+  <Step>
+    Dell'articolo vengono aggiornati **Categoria**, **Sottocategoria**, **Stato Conservazione**, **Shelf Life (giorni)**, **SKU**, **Note**, **Immagine** e le due scorte.
+  </Step>
+  <Step>
+    Se la riga descrive una confezione che l'articolo non aveva, viene aggiunta alle altre: quelle che c'erano restano.
+  </Step>
+  <Step>
+    Fornitore e prezzo della riga vengono collegati all'articolo: se quel fornitore c'era già con la stessa confezione, il prezzo viene aggiornato.
+  </Step>
+  <Step>
+    Con l'interruttore spento, le righe con un nome già presente vengono saltate e nel riepilogo compaiono come **articoli già esistenti ignorati**.
+  </Step>
+</Steps>
+
+## Buono a sapersi
+
+- Per dare allo stesso articolo due fornitori o due confezioni, metti due righe con lo stesso **Nome** e importa con **Sovrascrivi dati esistenti** attivo.
+- Per correggere un solo articolo fai prima dalla sua scheda: [Come si cambia nome, foto e codice di un articolo](/modificare-nome-foto-articolo).
+- Le colonne del file sono spiegate in [Come si compila il template Excel degli articoli](/compilare-template-excel-articoli).

@@ -1,0 +1,51 @@
+---
+title: "Come si crea un articolo da una riga di fattura"
+description: "Se in fattura c'è un prodotto che non hai ancora tra gli articoli, lo crei dalla scheda di collegamento, già con fornitore, prezzo e confezione."
+keywords: ["come creo un articolo dalla fattura", "l'articolo della fattura non esiste", "nuovo articolo da fattura", "crea e collega", "creare prodotto dalla fattura", "devo creare gli articoli prima di caricare le fatture", "aggiungere articolo mentre collego", "come inserisco la confezione dalla fattura", "cosa vuol dire multipack", "creare articoli dalle fatture", "articolo nuovo in fatura"]
+noindex: true
+---
+
+Non devi creare gli articoli prima di caricare le fatture. Quando in fattura c'è un prodotto che in Qubi non hai ancora, lo crei mentre colleghi la riga: nasce già con il fornitore, il prezzo e la confezione letti dal documento.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/invoices/linking" horizontal />
+
+## Creare l'articolo e collegarlo
+
+<Steps>
+  <Step>
+    Apri [Collegamento](https://www.qubisoftware.com/dashboard/invoices/linking) e premi **Avvia collegamento**: si apre la scheda **Collega Articolo**.
+  </Step>
+  <Step>
+    Premi **Crea**. In **Nome Articolo** trovi il nome scritto dal fornitore: cambialo con quello che usi tu in cucina.
+
+    <Frame caption="La scheda «Collega Articolo» sulla scelta «Crea», con il nome dell'articolo">
+      <img src="/images/creare-articolo-da-riga-fattura/crea-1100x1552-b11c9cf8.webp" alt="La scheda «Collega Articolo» sulla scelta «Crea», con il nome dell'articolo" width="1100" height="1552" />
+    </Frame>
+  </Step>
+  <Step>
+    Scegli la **Categoria** dell'articolo e la **Famiglia unità**, cioè se lo conti a peso, a volume o a pezzi.
+  </Step>
+  <Step>
+    Controlla **Dati fornitore** sotto **Definisci Confezione**: **Codice Fornitore (SKU)**, **Prezzo listino i.e.**, **Sconto %** e **IVA %** arrivano dalla fattura.
+  </Step>
+  <Step>
+    Compila **Dati confezione** con la confezione in cui arriva la merce. Se arriva in casse o cartoni con più pezzi dentro, accendi **Multipack** e scrivi quanti pezzi ci sono nel contenitore.
+
+    <Frame caption="La parte bassa della scheda: i dati della confezione e l'interruttore «Multipack»">
+      <img src="/images/creare-articolo-da-riga-fattura/confezione-1100x1552-d3dbb8be.webp" alt="La parte bassa della scheda: i dati della confezione e l'interruttore «Multipack»" width="1100" height="1552" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Crea e Collega**: l'articolo viene creato e la riga risulta collegata.
+  </Step>
+</Steps>
+
+<Tip>
+  Accendi **Compila con AI** se vuoi che, dopo il collegamento, Qubi completi la scheda dell'articolo e gli metta l'immagine. Se hai più sedi, con **Crea per tutte le sedi** l'articolo nasce in tutte le sedi attive.
+</Tip>
+
+## Buono a sapersi
+
+- Se esiste già un articolo con lo stesso nome, Qubi te lo dice: premi **Associa** e cercalo, così colleghi la riga a quello.
+- L'articolo creato lo ritrovi in [Articoli](https://www.qubisoftware.com/dashboard/products/articles), dove puoi completarlo quando vuoi.
+- Qubi può creare da solo gli articoli che non hai ancora: [Come si attiva l'autocollegamento](/attivare-autocollegamento-fatture).

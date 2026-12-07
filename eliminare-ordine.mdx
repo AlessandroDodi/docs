@@ -1,0 +1,50 @@
+---
+title: "Come si elimina un ordine"
+description: "Un ordine sbagliato o doppio si elimina dal menu ⋮ della sua pagina. Se la merce era già stata caricata e usata, Qubi lo segna come annullato per non falsare il magazzino."
+keywords: ["come elimino un ordine", "cancellare un ordine", "annullare un ordine", "ho fatto un ordine doppio", "elimina ordine", "togliere un ordine sbagliato", "come annullo un ordine al fornitore", "cosa succede al magazzino se elimino un ordine", "perché l'ordine risulta annullato", "eliminare ddt importato"]
+noindex: true
+---
+
+Un ordine fatto per sbaglio, o caricato due volte, si toglie dalla sua pagina. Qubi tiene conto del magazzino: se la merce di quell'ordine era già entrata, sistema anche le giacenze. Per eliminare serve il permesso di cancellare gli ordini.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/orders/orders" horizontal />
+
+## Eliminare un ordine
+
+<Steps>
+  <Step>
+    Apri [Ordini](https://www.qubisoftware.com/dashboard/orders/orders) e clicca l'ordine.
+  </Step>
+  <Step>
+    Premi il menu **⋮**, in alto a destra, e scegli **Elimina ordine**.
+
+    <Frame caption="Il menu ⋮ dell'ordine con la voce «Elimina ordine»">
+      <img src="/images/eliminare-ordine/menu-elimina-1600x512-bc33b965.webp" alt="Il menu ⋮ dell'ordine con la voce «Elimina ordine»" width="1600" height="512" />
+    </Frame>
+  </Step>
+  <Step>
+    Leggi la finestra **Conferma eliminazione**: dice cosa succede a quell'ordine.
+
+    <Frame caption="La finestra «Conferma eliminazione» di un ordine">
+      <img src="/images/eliminare-ordine/finestra-elimina-1312x610-3251c548.webp" alt="La finestra «Conferma eliminazione» di un ordine" width="1312" height="610" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Elimina**.
+  </Step>
+</Steps>
+
+## Cosa succede alla merce
+
+- Ordine **In attesa** o **Bozza**: viene eliminato insieme alle sue righe. In magazzino non cambia niente, perché la merce non era ancora entrata.
+- Ordine **Ricevuto** o **Parzialmente Ricevuto**, con la merce ancora intatta: l'ordine viene eliminato e i lotti che aveva caricato escono dal magazzino.
+- Ordine ricevuto la cui merce è già stata usata o spostata: l'ordine resta in elenco, segnato come **Annullato**, e le giacenze restano come sono.
+
+<Warning>
+  L'eliminazione non si può annullare. Se vuoi solo rifare l'ordine con altre quantità, prima rimettilo nel carrello.
+</Warning>
+
+## Buono a sapersi
+
+- Eliminare l'ordine in Qubi non avvisa il fornitore: se l'ordine gli era arrivato, diglielo tu.
+- Gli ordini **Annullato** restano nell'elenco e si trovano con il filtro **Stato**.

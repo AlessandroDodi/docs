@@ -1,0 +1,53 @@
+---
+title: "Cosa vuol dire stock negativo e come si sistema"
+description: "Un articolo è in negativo quando ne è uscito più di quanto ne risulta entrato. Ecco come trovare gli articoli sotto zero e rimetterli a posto."
+keywords: ["perché ho il magazzino in negativo", "stock negativo", "giacenza negativa", "quantità negativa in inventario", "cosa vuol dire stock negativo", "come tolgo i negativi", "articoli sotto zero", "inventario con il meno davanti", "perché la giacenza è sotto zero", "sistemare giacenze negative"]
+noindex: true
+---
+
+Un articolo va in **negativo** quando Qubi ha registrato più uscite che entrate: di solito una vendita, una produzione o uno scarico è arrivato prima che la merce fosse caricata in magazzino. Non si è rotto niente: basta caricare quello che manca, oppure dire a Qubi quanta merce c'è davvero.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/inventory/inventory" horizontal />
+
+## Trovare gli articoli in negativo
+
+<Steps>
+  <Step>
+    Apri [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory) e guarda il riquadro **Stock Negativo**: è il numero di articoli sotto zero nella sede scelta.
+
+    <Frame caption="Il riquadro Stock Negativo in cima all'Inventario">
+      <img src="/images/stock-negativo-inventario/riquadro-negativo-1600x465-3928c299.webp" alt="Il riquadro Stock Negativo in cima all'Inventario" width="1600" height="465" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi il pulsante dei filtri, a destra della ricerca, e in **Stato Stock** scegli **Stock Negativo**: restano solo gli articoli con il meno davanti.
+
+    <Frame caption="L'Inventario filtrato su Stock Negativo">
+      <img src="/images/stock-negativo-inventario/filtro-negativo-1600x868-b7c27b01.webp" alt="L'Inventario filtrato su Stock Negativo" width="1600" height="868" />
+    </Frame>
+  </Step>
+</Steps>
+
+## Rimetterli a posto
+
+<Steps>
+  <Step>
+    Chiediti perché manca il carico. Se la merce è arrivata con una fattura o un DDT che non è ancora entrato in magazzino, carica quello: la giacenza torna su da sola.
+  </Step>
+  <Step>
+    Se invece il carico non c'è mai stato, apri la [Conta](https://www.qubisoftware.com/dashboard/inventory/count), cerca l'articolo e scrivi in **Qta reale** quanta merce hai davvero sullo scaffale.
+  </Step>
+  <Step>
+    In **Motivo** scegli **Allineamento** e premi **OK**: la giacenza diventa quella che hai contato e la differenza non finisce tra gli sprechi.
+  </Step>
+</Steps>
+
+<Tip>
+  Se i negativi sono tanti perché parti adesso con il magazzino, conviene fare una conta completa una volta sola: [come si fa la conta dell'inventario](/fare-conta-inventario).
+</Tip>
+
+## Buono a sapersi
+
+- Le vendite della cassa scaricano gli ingredienti delle ricette anche se non li hai mai caricati: è il caso più frequente di negativo. Per non ritrovartelo, fai entrare la merce dalle fatture: [come si carica il magazzino dalle fatture](/caricare-magazzino-dalle-fatture).
+- Quando registri uno scarico più grande della giacenza, Qubi te lo dice prima di salvare: «Se insufficiente, il movimento andrà in negativo».
+- Nell'elenco un articolo in negativo ha **Val. (i.e.)** a 0,00 € finché non lo sistemi.

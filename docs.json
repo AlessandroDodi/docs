@@ -1,0 +1,298 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Guide di Qubi",
+  "description": "Come si usa Qubi, il gestionale per la ristorazione: guide passo per passo con le schermate.",
+  "colors": {
+    "primary": "#11703A",
+    "light": "#23D461",
+    "dark": "#11703A"
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://www.qubisoftware.com"
+  },
+  "favicon": "/favicon.svg",
+  "icons": {
+    "library": "lucide"
+  },
+  "appearance": {
+    "default": "system"
+  },
+  "styling": {
+    "eyebrows": "breadcrumbs"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Sito",
+        "href": "https://www.qubisoftware.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Apri Qubi",
+      "href": "https://www.qubisoftware.com/dashboard"
+    }
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "it",
+        "groups": [
+          {
+            "group": "Guide",
+            "pages": [
+              "index",
+              {
+                "group": "Articoli, ricette e menu",
+                "icon": "chef-hat",
+                "pages": [
+                  "aggiungere-articolo-a-mano",
+                  "importare-articoli-da-excel",
+                  "compilare-template-excel-articoli",
+                  "aggiornare-articoli-da-excel",
+                  "caricare-giacenza-iniziale-da-excel",
+                  "importare-articolo-dal-catalogo",
+                  "importare-articolo-con-codice-a-barre",
+                  "creare-articoli-da-whatsapp",
+                  "creare-articoli-con-assistente",
+                  "creare-articoli-a-voce",
+                  "cercare-filtrare-articoli",
+                  "modificare-nome-foto-articolo",
+                  "aggiungere-confezione-articolo",
+                  "aggiungere-fornitore-prezzo-articolo",
+                  "allergeni-articolo",
+                  "valori-nutrizionali-articolo",
+                  "scorta-minima-articolo",
+                  "conservazione-shelf-life-articolo",
+                  "resa-scarto-articolo",
+                  "applicare-tag-a-piu-articoli",
+                  "unificare-articoli-doppi",
+                  "eliminare-articolo",
+                  "creare-ricetta",
+                  "creare-sottocategoria-ricette",
+                  "aggiungere-ingredienti-ricetta",
+                  "calcolare-food-cost-ricetta",
+                  "scarto-e-resa-ricetta",
+                  "prezzo-vendita-e-margine-ricetta",
+                  "leggere-costi-ricetta",
+                  "modificare-ricetta",
+                  "duplicare-ricetta",
+                  "eliminare-ricetta",
+                  "usare-semilavorato-in-ricetta",
+                  "allergeni-ricetta",
+                  "cercare-e-filtrare-ricette",
+                  "foto-ricetta",
+                  "aggiungere-ingredienti-con-ai",
+                  "procedura-ricetta",
+                  "riproporzionare-ricetta",
+                  "scaricare-scheda-ricetta-pdf",
+                  "importare-ricette-excel",
+                  "stampare-tutte-le-ricette",
+                  "stampare-etichetta-ricetta",
+                  "cambiare-formato-etichette",
+                  "stampare-etichetta-lotto-produzione",
+                  "creare-menu",
+                  "aggiungere-ricette-al-menu",
+                  "libro-allergeni-menu",
+                  "pubblicare-menu-digitale",
+                  "personalizzare-menu-digitale",
+                  "scaricare-qr-menu",
+                  "aggiungere-coperto"
+                ]
+              },
+              {
+                "group": "Fatture e DDT",
+                "icon": "receipt-text",
+                "pages": [
+                  "importare-fattura-xml",
+                  "leggere-elenco-fatture",
+                  "cercare-e-filtrare-fatture",
+                  "aprire-fattura-e-leggere-righe",
+                  "modificare-dati-fattura",
+                  "collegare-righe-fattura-articoli",
+                  "creare-articolo-da-riga-fattura",
+                  "ignorare-riga-fattura",
+                  "correggere-collegamento-riga-fattura",
+                  "attivare-autocollegamento-fatture",
+                  "controllare-autocollegamento",
+                  "collegamento-di-massa-fatture",
+                  "prezzi-e-costi-dopo-collegamento",
+                  "variazioni-prezzo-fatture",
+                  "nota-di-credito-fornitore",
+                  "fattura-doppia-o-gia-presente",
+                  "eliminare-o-ricaricare-fattura",
+                  "caricare-ddt-foto-pdf",
+                  "confrontare-ddt-e-fattura",
+                  "mandare-fattura-a-magazzino",
+                  "segnare-fattura-pagata",
+                  "rateizzare-fattura",
+                  "scaricare-fatture-xml-pdf",
+                  "controllo-costi-segnalazioni",
+                  "collegare-cassetto-fiscale",
+                  "ricevere-fatture-sdi"
+                ]
+              },
+              {
+                "group": "Ordini e fornitori",
+                "icon": "shopping-cart",
+                "pages": [
+                  "aggiungere-articolo-al-carrello",
+                  "ordinare-ingredienti-ricetta-menu",
+                  "aggiungere-sottoscorta-al-carrello",
+                  "modificare-riga-carrello",
+                  "togliere-articolo-o-svuotare-carrello",
+                  "leggere-carrello-fornitori-sedi",
+                  "scaricare-pdf-carrello",
+                  "vedere-storico-carrello",
+                  "inviare-ordine-fornitore",
+                  "dividere-ordine-per-reparto",
+                  "leggere-elenco-ordini",
+                  "leggere-dettaglio-ordine",
+                  "ricevere-merce-ordine",
+                  "registrare-consegna-parziale",
+                  "scaricare-pdf-ordine",
+                  "rimandare-ordine-fornitore",
+                  "rifare-o-correggere-ordine",
+                  "eliminare-ordine",
+                  "importare-ddt-con-ai",
+                  "personalizzare-messaggio-whatsapp-ordini",
+                  "aggiungere-fornitore",
+                  "leggere-scheda-fornitore"
+                ]
+              },
+              {
+                "group": "Inventario",
+                "icon": "package",
+                "pages": [
+                  "leggere-pagina-inventario",
+                  "filtrare-inventario",
+                  "vedere-giacenza-per-sede",
+                  "stock-negativo-inventario",
+                  "caricare-merce-in-magazzino-a-mano",
+                  "registrare-spreco-magazzino",
+                  "registrare-vendita-da-inventario",
+                  "trasferire-merce-tra-sedi",
+                  "correggere-giacenza-articolo",
+                  "fare-conta-inventario",
+                  "conta-inventario-da-telefono",
+                  "importare-conta-inventario-excel",
+                  "scaricare-inventario-excel",
+                  "caricare-magazzino-dalle-fatture",
+                  "vedere-lotti-articolo",
+                  "controllare-scadenze-magazzino",
+                  "impostare-scorta-minima",
+                  "vedere-articoli-sottoscorta",
+                  "storico-movimenti-magazzino",
+                  "registrare-produzione-ricetta",
+                  "scegliere-lotti-ingredienti-produzione",
+                  "vedere-elenco-produzioni"
+                ]
+              },
+              {
+                "group": "Vendite e previsioni",
+                "icon": "trending-up",
+                "pages": [
+                  "collegare-la-cassa"
+                ]
+              },
+              {
+                "group": "Account e impostazioni",
+                "icon": "settings",
+                "pages": [
+                  "mettere-la-modalita-scura",
+                  "cambiare-la-lingua",
+                  "cambiare-la-valuta",
+                  "modificare-nome-e-logo-attivita",
+                  "aggiungere-una-sede",
+                  "modificare-i-dati-di-una-sede",
+                  "impostare-orari-di-apertura",
+                  "segnare-ferie-e-chiusure",
+                  "cambiare-sede-e-attivita",
+                  "invitare-un-utente",
+                  "cambiare-ruolo-a-un-utente",
+                  "limitare-utente-ad-alcune-sedi",
+                  "creare-un-ruolo-personalizzato",
+                  "riservare-schede-dashboard-a-un-ruolo",
+                  "rimuovere-un-utente",
+                  "scegliere-le-notifiche",
+                  "ricevere-il-report-via-email",
+                  "gestire-le-sottocategorie",
+                  "gestire-i-tag-degli-articoli",
+                  "gestire-i-reparti",
+                  "riattivare-un-articolo-ignorato",
+                  "scegliere-colonne-scheda-ricetta",
+                  "attivare-i-registri-haccp",
+                  "scegliere-il-metodo-full-cost",
+                  "aggiungere-un-conto-di-pagamento",
+                  "scegliere-cosa-fa-qubi-da-solo",
+                  "cancellare-scontrini-o-svuotare-inventario",
+                  "abilitare-un-numero-whatsapp",
+                  "collegare-le-recensioni-google",
+                  "stampare-cartello-qr-recensioni",
+                  "attivare-ordini-dal-tavolo",
+                  "creare-una-formula-a-prezzo-fisso",
+                  "stampare-i-qr-dei-tavoli",
+                  "impostare-la-timbratura",
+                  "creare-mansioni-e-reparti-del-personale",
+                  "creare-turni-preimpostati",
+                  "impostare-ferie-e-assenze-del-personale",
+                  "attivare-l-abbonamento",
+                  "cambiare-piano-abbonamento",
+                  "gestire-pagamenti-e-fatture-abbonamento",
+                  "disdire-l-abbonamento",
+                  "modificare-il-profilo",
+                  "cambiare-la-password",
+                  "uscire-e-controllare-i-dispositivi",
+                  "lasciare-un-attivita",
+                  "comprimere-la-barra-laterale",
+                  "cercare-in-qubi",
+                  "trovare-guide-e-assistenza"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "search": {
+    "prompt": "Cerca nelle guide…"
+  },
+  "seo": {
+    "indexing": "navigable"
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "chatgpt",
+      "claude"
+    ]
+  },
+  "errors": {
+    "404": {
+      "redirect": false,
+      "title": "Questa guida non c'è",
+      "description": "Forse ha cambiato nome. Cercala con ⌘K, oppure riparti dall'indice."
+    }
+  },
+  "footer": {
+    "links": [
+      {
+        "header": "Qubi",
+        "items": [
+          {
+            "label": "Sito",
+            "href": "https://www.qubisoftware.com"
+          },
+          {
+            "label": "Accedi",
+            "href": "https://www.qubisoftware.com/dashboard"
+          }
+        ]
+      }
+    ]
+  }
+}

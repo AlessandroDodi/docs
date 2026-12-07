@@ -1,0 +1,87 @@
+---
+title: "Collegare la cassa a Qubi"
+description: "Scegli la cassa di ogni sede dalle Impostazioni: la Cassa Qubi oppure la cassa che hai già. Da lì scontrini e vendite arrivano in Qubi da soli."
+keywords: ["posso collegare la mia cassa?", "collegamento cassa", "come collego il registratore di cassa", "gli scontrini entrano da soli?", "e per gli scontrini?", "sincronizzare la cassa", "con quali sistemi di cassa siete integrati ?", "posso collegare la mia cassa ?", "collegare ipratico", "collegare il pos", "come importo le vendite dalla cassa", "scollegare la cassa"]
+noindex: true
+---
+
+Quando la cassa è collegata, gli scontrini entrano in Qubi da soli: vedi le vendite del giorno, il food cost reale e il magazzino che si scarica con quello che vendi. Ogni sede ha la sua cassa: la **Cassa Qubi**, che emette lo scontrino fiscale senza registratore telematico, oppure quella che usi già. Qubi si collega a **Cassanova**, **iPratico**, **Quenta** e **Passepartout**. Serve il permesso sulle integrazioni.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/settings?tab=integrations&sezione=cassa" horizontal />
+
+## Collegare la cassa che hai già
+
+<Steps>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings), scegli [Integrazioni](https://www.qubisoftware.com/dashboard/settings?tab=integrations) e poi la scheda [Cassa](https://www.qubisoftware.com/dashboard/settings?tab=integrations&sezione=cassa). Trovi un riquadro per ogni sede.
+  </Step>
+  <Step>
+    Sulla sede che vuoi collegare premi **Scegli la cassa**.
+
+    <Frame caption="Il riquadro di una sede senza cassa, con il pulsante «Scegli la cassa»">
+      <img src="/images/collegare-la-cassa/scegli-la-cassa-1600x120-c3f2e166.webp" alt="Il riquadro di una sede senza cassa, con il pulsante «Scegli la cassa»" width="1600" height="120" />
+    </Frame>
+  </Step>
+  <Step>
+    Sotto **Oppure collega la tua cassa** premi il nome della tua: **Cassanova**, **iPratico** o **Quenta**.
+
+    <Frame caption="La finestra con la Cassa Qubi e le casse che si possono collegare">
+      <img src="/images/collegare-la-cassa/elenco-casse-1280x1054-a4037b18.webp" alt="La finestra con la Cassa Qubi e le casse che si possono collegare" width="1280" height="1054" />
+    </Frame>
+  </Step>
+  <Step>
+    Inserisci i dati di accesso che la finestra ti chiede. Per **Cassanova** la API key e il numero del punto vendita (Sales Point ID). Per **iPratico** la API key completa: numero dell'account, due punti e chiave. Per **Quenta** l'ID del negozio, l'email e la password dell'utente.
+
+    <Frame caption="La finestra «Connetti POS» con i dati di accesso della cassa">
+      <img src="/images/collegare-la-cassa/connetti-pos-1280x774-84169ab3.webp" alt="La finestra «Connetti POS» con i dati di accesso della cassa" width="1280" height="774" />
+    </Frame>
+  </Step>
+  <Step>
+    Con **Quenta** puoi scegliere una data in **Importa gli scontrini dal**, per avere anche gli scontrini passati. È facoltativo.
+  </Step>
+  <Step>
+    Premi **Connetti**. Sul riquadro della sede compare il nome della cassa con la scritta **collegata**.
+  </Step>
+</Steps>
+
+<Note>
+  Passepartout si collega con un programma installato sul computer del locale, che manda le vendite a Qubi ogni 15 minuti. Scrivici in chat o su WhatsApp: lo configuriamo insieme a te.
+</Note>
+
+## Usare la Cassa Qubi
+
+<Steps>
+  <Step>
+    Nella scheda [Cassa](https://www.qubisoftware.com/dashboard/settings?tab=integrations&sezione=cassa) premi **Scegli la cassa** sulla sede.
+  </Step>
+  <Step>
+    Premi **Cassa Qubi**, quella con l'etichetta **Consigliata**, e segui i passaggi per attivarla con i dati fiscali della tua attività.
+  </Step>
+  <Step>
+    Menu, vendite e magazzino sono già collegati: non c'è niente da sincronizzare.
+  </Step>
+</Steps>
+
+## Abbinare i piatti della cassa agli ingredienti
+
+<Steps>
+  <Step>
+    Sul riquadro della sede collegata premi **Gestisci**: si apre la finestra **Gestisci POS**.
+  </Step>
+  <Step>
+    Premi **Sincronizza prodotti con POS** per portare in Qubi i piatti della cassa: diventano ricette.
+  </Step>
+  <Step>
+    Premi **Collega ingredienti**: si apre la pagina [Collega ingredienti POS](https://www.qubisoftware.com/dashboard/pos-linking), con le ricette arrivate dalla cassa. Collega ogni ricetta ai suoi articoli: serve una volta sola, e da lì ogni scontrino scarica gli ingredienti giusti.
+  </Step>
+  <Step>
+    Se avevi già creato le tue ricette in Qubi, premi **Abbina ricette (evita doppioni)** per unirle a quelle della cassa.
+  </Step>
+</Steps>
+
+## Dopo il collegamento
+
+- Le vendite arrivano da sole. Per farle rientrare a mano, in **Gestisci POS** premi **Sincronizza vendite con POS** e scrivi il **Numero di giorni** da rileggere.
+- Gli scontrini li trovi in [Vendite](https://www.qubisoftware.com/dashboard/sales).
+- Per staccare la cassa, in **Gestisci POS** premi **Scollega POS** e conferma: le vendite non si sincronizzano più finché non la ricolleghi.
+- La tua cassa è un'altra? Scrivici: lo guardiamo insieme.

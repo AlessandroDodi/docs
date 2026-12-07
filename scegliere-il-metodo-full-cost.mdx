@@ -1,0 +1,53 @@
+---
+title: "Come si sceglie il metodo del full cost"
+description: "Per ogni sede decidi se Qubi calcola il full cost dalle vendite della cassa, dallo scenario previsionale o se sceglie da solo in base a quante vendite ci sono."
+keywords: ["come viene calcolato il full cost", "full cost da pos o previsionale", "cambiare metodo full cost", "metodo full cost", "il full cost non usa le vendite", "soglia pos automatico", "full cost automatico", "perché il full cost usa lo scenario previsionale", "impostare full cost per sede", "costo pieno dei piatti"]
+noindex: true
+---
+
+Il **full cost** di un piatto aggiunge al costo degli ingredienti la sua parte di costi generali. Qubi lo può calcolare in due modi: dalle **vendite della cassa** oppure dallo **scenario previsionale**. Quale usare lo scegli tu, sede per sede. Serve il permesso sulle impostazioni generali.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/settings" horizontal />
+
+## Cambiare il metodo di una sede
+
+<Steps>
+  <Step>
+    Apri [Impostazioni](https://www.qubisoftware.com/dashboard/settings): nella sezione **Generale** scorri fino a **Costi e articoli**. Alla riga **Metodo full cost** leggi il metodo di ogni sede.
+  </Step>
+  <Step>
+    Premi **Modifica**.
+
+    <Frame caption="Il riquadro «Costi e articoli» con la riga «Metodo full cost»">
+      <img src="/images/scegliere-il-metodo-full-cost/costi-e-articoli-1600x677-704a2fc4.webp" alt="Il riquadro «Costi e articoli» con la riga «Metodo full cost»" width="1600" height="677" />
+    </Frame>
+  </Step>
+  <Step>
+    Nella finestra **Modifica metodo full cost** scegli la **Sede**.
+
+    <Frame caption="La finestra «Modifica metodo full cost»">
+      <img src="/images/scegliere-il-metodo-full-cost/finestra-metodo-1164x960-dc802300.webp" alt="La finestra «Modifica metodo full cost»" width="1164" height="960" />
+    </Frame>
+  </Step>
+  <Step>
+    Scegli il **Metodo full cost**: **Automatico**, **POS** o **Previsionale**.
+  </Step>
+  <Step>
+    Con **Automatico** scrivi la **Soglia POS automatico**: è il numero di vendite nel periodo sopra il quale Qubi usa i dati della cassa.
+  </Step>
+  <Step>
+    Premi **Salva**.
+  </Step>
+</Steps>
+
+## Cosa cambia fra i tre metodi
+
+- **Automatico**: usa il full cost da POS solo quando nel periodo ci sono almeno le vendite indicate nella soglia. Sotto soglia usa lo scenario previsionale attivo della sede.
+- **POS**: calcola sempre dalle vendite collegate.
+- **Previsionale**: usa sempre lo scenario attivo.
+
+## Buono a sapersi
+
+- Ogni sede può avere un metodo diverso: una sede aperta da poco può restare su **Previsionale** mentre le altre usano la cassa.
+- Per avere il calcolo da POS servono le vendite della cassa: vedi [Collegare la cassa a Qubi](/collegare-la-cassa).
+- Nello stesso riquadro, **Articolo su tutte le sedi** preseleziona «Crea per tutte le sedi» quando colleghi un articolo e aggiorna il prezzo su tutte le sedi attive.
