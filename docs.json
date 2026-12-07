@@ -60,7 +60,9 @@
                   "creare-articoli-con-assistente",
                   "creare-articoli-a-voce",
                   "cercare-filtrare-articoli",
+                  "leggere-scheda-articolo",
                   "modificare-nome-foto-articolo",
+                  "compilare-articolo-con-ai",
                   "aggiungere-confezione-articolo",
                   "aggiungere-fornitore-prezzo-articolo",
                   "storico-prezzi-articolo",
@@ -209,6 +211,14 @@
                   "valore-magazzino-nel-tempo",
                   "assegnare-frigo-articolo-inventario",
                   "muovere-magazzino-da-whatsapp"
+                ]
+              },
+              {
+                "group": "HACCP",
+                "icon": "thermometer",
+                "pages": [
+                  "leggere-pagina-haccp",
+                  "registrare-temperatura-frigo"
                 ]
               },
               {
