@@ -74,6 +74,7 @@
                   "separare-confezioni-in-nuovo-articolo",
                   "eliminare-articolo",
                   "cambiare-unita-riferimento-articolo",
+                  "sedi-articolo",
                   "creare-ricetta",
                   "creare-sottocategoria-ricette",
                   "aggiungere-ingredienti-ricetta",
@@ -138,7 +139,8 @@
                   "ricevere-fatture-sdi",
                   "collegare-sibill-fatture",
                   "importare-fatture-pregresse",
-                  "scegliere-sede-importazione-fattura"
+                  "scegliere-sede-importazione-fattura",
+                  "fornitore-creato-da-fattura"
                 ]
               },
               {
@@ -173,7 +175,8 @@
                   "unire-fornitori-doppi",
                   "eliminare-fornitore",
                   "assegnare-fornitore-articolo",
-                  "confrontare-prezzi-fornitori"
+                  "confrontare-prezzi-fornitori",
+                  "vedere-ordini-fatture-fornitore"
                 ]
               },
               {
@@ -196,12 +199,16 @@
                   "caricare-magazzino-dalle-fatture",
                   "vedere-lotti-articolo",
                   "controllare-scadenze-magazzino",
-                  "impostare-scorta-minima",
                   "vedere-articoli-sottoscorta",
                   "storico-movimenti-magazzino",
                   "registrare-produzione-ricetta",
                   "scegliere-lotti-ingredienti-produzione",
-                  "vedere-elenco-produzioni"
+                  "vedere-elenco-produzioni",
+                  "stampare-qr-inventario",
+                  "contare-inventario-con-qr",
+                  "valore-magazzino-nel-tempo",
+                  "assegnare-frigo-articolo-inventario",
+                  "muovere-magazzino-da-whatsapp"
                 ]
               },
               {
