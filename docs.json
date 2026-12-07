@@ -487,6 +487,28 @@
                       "leggere-analitica-budget",
                       "analizzare-la-spesa-per-tag"
                     ]
+                  },
+                  {
+                    "group": "Dashboard personalizzate",
+                    "pages": [
+                      "creare-scheda-dashboard",
+                      "rinominare-spostare-eliminare-scheda-dashboard",
+                      "aggiungere-widget-alla-dashboard",
+                      "spostare-o-togliere-widget-dashboard",
+                      "cambiare-periodo-e-sede-della-dashboard",
+                      "scegliere-azioni-rapide-e-pagine-preferite"
+                    ]
+                  },
+                  {
+                    "group": "Capire i numeri",
+                    "pages": [
+                      "tutti-i-kpi-di-qubi",
+                      "food-cost-percentuale-e-margine",
+                      "full-cost-e-costi-generali",
+                      "mol-ebitda-e-break-even-point",
+                      "scostamento-dal-budget",
+                      "valore-del-magazzino"
+                    ]
                   }
                 ]
               },
@@ -494,16 +516,33 @@
                 "group": "Vendite e previsioni",
                 "icon": "trending-up",
                 "pages": [
-                  "collegare-la-cassa"
+                  {
+                    "group": "Cassa collegata",
+                    "pages": [
+                      "collegare-la-cassa"
+                    ]
+                  }
                 ]
               },
               {
                 "group": "Sala, cucina e cassa",
                 "icon": "utensils",
                 "pages": [
-                  "disegnare-la-sala-e-i-tavoli",
-                  "modificare-o-eliminare-un-tavolo",
-                  "aggiungere-arredi-alla-mappa-della-sala"
+                  {
+                    "group": "Sala e tavoli",
+                    "pages": [
+                      "disegnare-la-sala-e-i-tavoli",
+                      "modificare-o-eliminare-un-tavolo",
+                      "aggiungere-arredi-alla-mappa-della-sala",
+                      "leggere-la-mappa-dei-tavoli"
+                    ]
+                  },
+                  {
+                    "group": "Comande e cucina",
+                    "pages": [
+                      "aprire-un-tavolo-e-la-comanda"
+                    ]
+                  }
                 ]
               },
               {

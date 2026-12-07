@@ -1,0 +1,145 @@
+---
+title: "Tutti i KPI di Qubi, uno per uno"
+description: "L'elenco di tutti i numeri che Qubi mostra nelle analitiche e nei widget della dashboard: cosa vogliono dire, come si calcolano e in che pagina li trovi."
+keywords: ["cosa vuol dire questo numero", "elenco di tutti i kpi", "come si calcola il margine", "cosa significa i.e.", "cosa vuol dire iva esclusa nei titoli", "cosa vuol dire pmnv", "cosa vuol dire smc", "cosa vuol dire mol", "dove vedo il valore del magazzino", "cosa significa costo del venduto", "cosa significa scostamento", "come si calcola lo scontrino medio"]
+noindex: true
+---
+
+Qubi mostra i suoi numeri in due posti: nelle pagine di [Analitiche](/dove-trovo-le-analitiche) e nei widget della [Home](https://www.qubisoftware.com/dashboard). Sono gli stessi numeri, calcolati allo stesso modo. Qui li trovi tutti, raggruppati per argomento, con il nome scritto come nell'app, cosa vogliono dire e come si calcolano.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/analytics/sales" horizontal />
+
+<Note>
+  «(i.e.)» nei titoli vuol dire **IVA esclusa**: il numero è al netto dell'IVA. «(i.i.)» vuol dire IVA inclusa. Se il titolo non ha niente, il numero non è un importo (una percentuale, un conteggio) oppure l'IVA non c'entra.
+</Note>
+
+Quasi tutti i numeri hanno una **i** accanto al titolo che spiega il calcolo: vedi [Come si leggono le spiegazioni dei grafici](/leggere-le-spiegazioni-dei-grafici). Per i conti spiegati con un esempio vedi [Cosa vuol dire food cost e come si calcola il margine](/food-cost-percentuale-e-margine), [Full cost e costi generali: come si calcolano](/full-cost-e-costi-generali), [MOL, EBITDA e Break Even Point: come si calcolano](/mol-ebitda-e-break-even-point), [Cosa vuol dire scostamento dal budget e come si calcola](/scostamento-dal-budget) e [Come si calcola il valore del magazzino](/valore-del-magazzino).
+
+### Vendite
+
+- **Vendite Totali (i.e.)**: quanto hai incassato nel periodo, coperti compresi. Somma delle righe di scontrino al netto dell'IVA e degli sconti. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Costo Ricette (i.e.)**: quanto sono costate le ricette vendute. Ingredienti più tempo di produzione più quota di costi generali, calcolati al momento di ogni vendita. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Margine (i.e.)**: quello che resta del venduto dopo il costo delle ricette, senza contare i coperti. Non include le spese fisse che non sono assegnate alle ricette. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Margine %**: il margine diviso le vendite, sempre senza coperti, per cento. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Coperti Venduti**: quanti coperti hai venduto, cioè le porzioni di coperto battute negli scontrini. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **PMNV (Piatti) (i.e.)**: il prezzo medio di un piatto, senza IVA. Si calcola dividendo l'incasso di ricette e menu (senza coperti) per le porzioni vendute. Si trova nel riquadro **KPI Vendite** di [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **SMC (Cliente) (i.e.)**: quanto spende in media ogni cliente. Totale degli scontrini diviso il numero di clienti, dove ogni scontrino conta quanti coperti ha, e almeno uno. Se è più alto del **PMNV** i clienti prendono più di un piatto a testa. Si trova nel riquadro **KPI Vendite** di [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Break Even Point (i.e.)**: il fatturato che ti serve per coprire i costi. Costi fissi diviso la quota di ricavi che resta dopo gli ingredienti. Il contachilometri ha tre zone: **Zona Perdita**, **Vicino al BEP** e **Zona Profitto**. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Vendite Medie per Giorno (i.e.)**: in quali giorni della settimana vendi di più. Media del numero di vendite per giorno della settimana nel periodo. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Distribuzione per Fascia Oraria**: quanti conti fai a colazione, pranzo e cena. Percentuale di scontrini per fascia, non di euro. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+- **Margine Lordo per Categoria (i.e.)**: dove guadagni di più. Ricavi meno costi diretti per ogni categoria di ricetta, nel periodo. Si trova in [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales).
+
+### Food cost e ricette
+
+- **Trend Food Cost % (Teorico)**: quanto pesano gli ingredienti sul fatturato, giorno per giorno. Costo degli ingredienti venduti diviso le vendite, per cento; un giorno senza vendite vale 0. Si trova in [Analitiche Costi](https://www.qubisoftware.com/dashboard/analytics/costs) e nel widget **Andamento food cost**.
+- **Food Cost (i.e.)** (anche **Ingredienti (i.e.)**): il costo degli ingredienti di una ricetta. Per ogni ingrediente quantità lorda per prezzo al chilo, sommati. Si trova nella scheda **Panoramica** di una [ricetta](https://www.qubisoftware.com/dashboard/products/recipes), sotto **Analisi Costi Ricetta**.
+- **Produzione (i.e.)**: il tempo del personale per fare il piatto. Minuti di preparazione, cottura e impiattamento per il costo orario di ciascuna fase. Si trova nella scheda **Panoramica** di una [ricetta](https://www.qubisoftware.com/dashboard/products/recipes).
+- **Generali (i.e.)**: la quota di spese fisse che pesa sul piatto. Spese fisse divise il fatturato, per il prezzo netto del piatto. Si trova nella scheda **Panoramica** di una [ricetta](https://www.qubisoftware.com/dashboard/products/recipes).
+- **Totale Costi**: il full cost del piatto, cioè **Food Cost (i.e.)** più **Produzione (i.e.)** più **Generali (i.e.)**. Si trova al centro della ciambella di **Analisi Costi Ricetta**, nella scheda **Panoramica** di una [ricetta](https://www.qubisoftware.com/dashboard/products/recipes).
+- **Composizione del Prezzo**: come si divide il prezzo netto del piatto fra i tre costi e il **Margine**. Il margine è il prezzo netto meno i costi, in percentuale del prezzo netto. Si trova nella scheda **Panoramica** di una [ricetta](https://www.qubisoftware.com/dashboard/products/recipes).
+- **Margine: x% (Target: y%)**: il margine di oggi contro quello che vuoi tu. Il target lo scrivi nei dettagli della ricetta come **Margine target (%)**. Si trova in **Analisi target**, nella scheda **Panoramica** di una [ricetta](https://www.qubisoftware.com/dashboard/products/recipes).
+- **Costo Target (i.e.)**: il costo massimo che il piatto potrebbe avere per dare il margine voluto. Prezzo netto per uno meno il margine target. Si trova in **Analisi target**.
+- **Prezzo Target (i.e.)**: il prezzo a cui dovresti vendere con i costi di oggi. Totale dei costi diviso uno meno il margine target. Si trova in **Analisi target**.
+- **Food Cost Target (i.e.)**: quanto potrebbero costare al massimo gli ingredienti. Costo Target meno produzione e generali. Si trova in **Analisi target**.
+- **Margine più alto** e **Margine più basso**: le ricette che rendono di più e di meno. Per ogni ricetta conta l'ultima vendita con un costo calcolato; colonne **Costo**, **Prezzo (i.e.)** e **Margine** in percentuale. Sono widget della [Home](https://www.qubisoftware.com/dashboard).
+- **Ricette più vendute** e **Ricette meno vendute**: le ricette che escono di più e di meno. Classifica per porzioni vendute nel periodo, con **Porzioni** e **Ric. tot. (i.e.)**, il ricavo totale. Sono widget della [Home](https://www.qubisoftware.com/dashboard).
+- **Popolarità** e **Redditività** della matrice delle ricette: due punteggi da 1 a 10 per ogni piatto, il primo sulla quantità venduta, il secondo sul margine percentuale. Si calcolano rispetto al piatto peggiore e al migliore del periodo; sopra 5,5 il punteggio è alto, e il piatto finisce in **Stelle**, **Enigmi**, **Cavalli di Battaglia** o **Cani**. Si trovano in [Analitiche Ricette](https://www.qubisoftware.com/dashboard/analytics/recipes): vedi [Come si legge la matrice delle ricette](/leggere-matrice-ricette).
+
+### Acquisti e fornitori
+
+- **Articolo più aumentato** e **Articolo più diminuito**: gli articoli il cui prezzo è salito o sceso di più. Variazione percentuale del prezzo al chilo fra inizio e fine periodo, partendo dall'ultimo prezzo noto prima del periodo. Si trovano in [Analitiche Fornitura](https://www.qubisoftware.com/dashboard/analytics/procurement).
+- **Fornitore più in aumento** e **Fornitore più in diminuzione**: i fornitori che hanno alzato o abbassato di più i prezzi. Confronto del prezzo medio al chilo del loro assortimento a inizio e fine periodo. Si trovano in [Analitiche Fornitura](https://www.qubisoftware.com/dashboard/analytics/procurement).
+- **Articoli: variazione prezzo più alta**: la classifica degli articoli con la maggiore variazione percentuale di prezzo, in più o in meno, rispetto all'ultimo acquisto. Si trova in [Analitiche Fornitura](https://www.qubisoftware.com/dashboard/analytics/procurement).
+- **Prezzi e Margini nel tempo (i.e.)**: come si muovono il prezzo medio di vendita per articolo e il margine medio per porzione. Si trova in [Analitiche Fornitura](https://www.qubisoftware.com/dashboard/analytics/procurement).
+- **Articoli più ordinati**: cosa compri di più. Classifica per quantità di unità ordinate nel periodo. Si trova in [Analitiche Fornitura](https://www.qubisoftware.com/dashboard/analytics/procurement).
+- **Fornitori più usati**: da chi compri di più. Per ogni fornitore **Ordini**, **Articoli** e **Spesa totale (i.i.)**. Si trova in [Analitiche Fornitura](https://www.qubisoftware.com/dashboard/analytics/procurement).
+- **Base** e **Spread**: nel confronto prezzi, **Base** è il prezzo del fornitore più economico per un articolo; **Spread** è la differenza fra il più caro e il più economico, anche in percentuale della base. Si trovano in [Confronta prezzi](https://www.qubisoftware.com/dashboard/analytics/compare-prices).
+- **Ordini in consegna oggi**: le consegne attese in giornata. Ordini con data di consegna di oggi, con **Fornitore**, **Totale (i.i.)** e **Consegna**. È un widget della [Home](https://www.qubisoftware.com/dashboard).
+- **Fatture arrivate**: le ultime fatture entrate in Qubi, con l'etichetta **Nuova** su quelle che non hai ancora aperto. È un widget della [Home](https://www.qubisoftware.com/dashboard); le fatture sono in [Fatture](https://www.qubisoftware.com/dashboard/invoices/invoices).
+
+### Magazzino e sprechi
+
+- **Valore magazzino ora**: quanto vale la merce in giacenza adesso. Per ogni lotto, quantità rimasta per costo al grammo. Non dipende dal periodo. Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory).
+- **Valore (i.e.)**: lo stesso valore del magazzino, nella parte alta della pagina [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory).
+- **Valore in entrata (i.e.)**: la merce entrata nel periodo: carichi da fattura, produzioni e rettifiche in aumento. Non è quanto hai pagato ai fornitori. Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory).
+- **Valore in uscita (i.e.)**: la merce uscita nel periodo: consumi da vendita, sprechi, scarichi e rettifiche in diminuzione. Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory).
+- **Differenza (i.e.)**: entrate meno uscite del periodo. Positiva, il magazzino si è caricato; negativa, si è svuotato. Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory).
+- **Movimenti totali**: quante righe di movimento hai registrato nel periodo, entrate e uscite insieme. Conta i movimenti, non i prodotti. Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory).
+- **Valore Inventario nel Tempo (i.e.)**: il valore del magazzino giorno per giorno, ricostruito partendo da oggi e annullando i movimenti. Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory).
+- **Stock Sotto Minimo**: quanti articoli hanno meno scorta della soglia minima. Gli articoli senza soglia non si contano. Si trova nella pagina [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory).
+- **Stock Sopra Massimo**: quanti articoli hanno più scorta della soglia massima. Si trova nella pagina [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory).
+- **Stock Negativo**: quanti articoli risultano sotto zero, di solito perché una vendita o uno scarico è stato registrato prima del carico. Si trova nella pagina [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory).
+- **Sottoscorta** e **Sovra Scorta**: gli elenchi degli articoli con giacenza **Attuale** sotto il **Minimo** o sopra il **Massimo** che hai impostato. Si trovano in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory) e come widget.
+- **Scadenze imminenti**: i lotti vicini alla scadenza, o già scaduti, con **Quantità** e valore (**Val. (i.e.)**). Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory) e come widget.
+- **Prodotti più costosi in inventario**: gli articoli più costosi in magazzino, con **Quantità** e valore (**Val. (i.e.)**). Si trova in [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory); il widget si chiama **Articoli di maggior valore**.
+- **Valore Sprechi (i.e.)**: quanto valevano le merci buttate. Somma del loro costo di magazzino, per i soli movimenti con motivo Spreco, Scaduto o Tappo. Si trova in [Analitiche Spreco](https://www.qubisoftware.com/dashboard/analytics/waste).
+- **Peso Totale**: quanto pesano le merci buttate, sugli stessi movimenti del valore. Si trova in [Analitiche Spreco](https://www.qubisoftware.com/dashboard/analytics/waste).
+- **Incidenti**: quante volte hai registrato uno spreco, non quanti prodotti: dieci chili buttati insieme valgono un incidente. Si trova in [Analitiche Spreco](https://www.qubisoftware.com/dashboard/analytics/waste).
+- **Più Sprecato**: il prodotto con il valore buttato più alto nel periodo, non quello buttato più spesso. Si trova in [Analitiche Spreco](https://www.qubisoftware.com/dashboard/analytics/waste).
+- **Prodotti più sprecati (valore) (i.e.)** e **Prodotti più sprecati (peso) (i.e.)**: le due classifiche dei prodotti peggiori, per valore (peso per costo unitario) e per peso. Si trovano in [Analitiche Spreco](https://www.qubisoftware.com/dashboard/analytics/waste).
+
+### Costi e margini
+
+- **Spesa Totale (i.e.)**: tutto quello che hai speso nel periodo. Costi fissi più acquisti di materie prime più costo del venduto. Le materie prime pesano due volte, quando le compri e quando le vendi in un piatto. Si trova in [Analitiche Costi](https://www.qubisoftware.com/dashboard/analytics/costs).
+- **Costi Fissi (i.e.)**: affitto, utenze, abbonamenti, personale e altri costi ricorrenti, più le fatture non alimentari, per competenza. Non include le materie prime. Si trova in [Analitiche Costi](https://www.qubisoftware.com/dashboard/analytics/costs).
+- **Costo del Venduto (i.e.)**: il costo degli ingredienti delle ricette vendute, fissato al momento della vendita. Le righe di scontrino non collegate a una ricetta valgono zero. Si trova in [Analitiche Costi](https://www.qubisoftware.com/dashboard/analytics/costs).
+- **Margine (i.e.)** di Analitiche Costi: gli incassi meno la **Spesa Totale**. Eredita il doppio conteggio delle materie prime, quindi è più basso del margine vero: il confronto giusto è il MOL. Si trova in [Analitiche Costi](https://www.qubisoftware.com/dashboard/analytics/costs).
+- **Ricavi Netti (i.e.)**: le vendite del periodo senza IVA, coperti compresi. Si trova in [Analitiche MOL / EBITDA](https://www.qubisoftware.com/dashboard/analytics/mol).
+- **Costi Operativi (i.e.)**: tutte le uscite d'acquisto e di gestione del periodo, acquisti non ancora consumati compresi; esclusi ammortamenti, oneri finanziari e imposte sul reddito. Si trova in [Analitiche MOL / EBITDA](https://www.qubisoftware.com/dashboard/analytics/mol).
+- **MOL / EBITDA (i.e.)**: il risultato della gestione prima di ammortamenti, interessi e imposte. Ricavi netti meno costi operativi. Si trova in [Analitiche MOL / EBITDA](https://www.qubisoftware.com/dashboard/analytics/mol).
+- **MOL %**: quanto resta di ogni euro di ricavo dopo i costi operativi. Il MOL diviso i ricavi netti, per cento. Si trova in [Analitiche MOL / EBITDA](https://www.qubisoftware.com/dashboard/analytics/mol).
+- **Punto di Pareggio (MOL) (i.e.)**: il momento in cui le **Entrate cumulate** superano le **Uscite cumulate**. Si trova in [Analitiche MOL / EBITDA](https://www.qubisoftware.com/dashboard/analytics/mol).
+- **Budget (i.e)** e **Reale (i.e)**: quanto avevi previsto e quanto hai speso, per categoria, in un mese. Il reale arriva da fatture e costi già inseriti. Si trovano nella pagina [Budget](https://www.qubisoftware.com/dashboard/costs/budget).
+- **Differenza (i.e)**: budget meno reale. Positiva se ti è avanzato qualcosa. Si trova nella pagina [Budget](https://www.qubisoftware.com/dashboard/costs/budget).
+- **% di scostamento**: di quanto il reale si è allontanato dal budget, in percentuale del budget. Positiva, hai speso più del previsto. Si trova nella pagina [Budget](https://www.qubisoftware.com/dashboard/costs/budget).
+- **Differenza Reale / Budget** e **Differenza in %**: la differenza dell'intero anno, in euro e in percentuale. Si trovano in [Analitica Budget](https://www.qubisoftware.com/dashboard/analytics/budget).
+- **Miglior Mese** e **Peggior Mese**: il mese con lo scostamento più basso e quello con lo scostamento più alto, fra i mesi con un budget. Si trovano in [Analitica Budget](https://www.qubisoftware.com/dashboard/analytics/budget).
+
+### Personale
+
+- **Ore pianificate**: le ore di lavoro dei turni della settimana, al netto delle pause. Si trova nel widget **Turni della settimana**, con il dettaglio nel [Planning](https://www.qubisoftware.com/dashboard/turni).
+- **Persone in turno**: quante persone diverse hanno almeno un turno nella settimana. Si trova nel widget **Turni della settimana**.
+- **Turni scoperti**: i turni della settimana senza nessuno assegnato. Si trova nel widget **Turni della settimana**.
+- **in servizio su**: nel widget **Chi lavora oggi**, quante persone stanno lavorando sul totale dei turni di oggi; ogni turno ha lo stato **In servizio**, **In pausa**, **Uscito**, **Non timbrato**, **In arrivo** o **Scoperto**.
+- **Richieste in attesa**: le richieste di ferie e permessi non ancora decise. È un widget; le richieste si decidono in [Ferie e assenze](https://www.qubisoftware.com/dashboard/turni/assenze).
+- **Assenze prossimi 7 giorni**: chi manca oggi e nei prossimi giorni, fra ferie, malattia e permessi. È un widget della [Home](https://www.qubisoftware.com/dashboard).
+- **Ore di turno per sede**: le ore pianificate nella settimana corrente in ogni sede, con le persone coinvolte. Sta fra i widget di **Confronto sedi**.
+
+### Recensioni
+
+- **Media complessiva**: la media di tutte le recensioni scaricate dalla scheda Google. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+- **Recensioni totali**: quante recensioni sono state scaricate, con o senza testo. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+- **Ultimi 30 giorni**: media e numero delle recensioni degli ultimi 30 giorni, con il confronto sui 30 precedenti. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+- **Con risposta**: la quota delle recensioni a cui hai risposto su Google. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+- **Andamento del punteggio**: la linea **Media su Google** è la media di tutte le recensioni fino a quel mese; le colonne **Recensioni nel mese** sono quelle arrivate in ogni mese. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+- **Distribuzione delle stelle**: quante recensioni hai per ogni voto, da 1 a 5. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+- **Sentiment per categoria**: un indice da 0 a 100 sul tono delle recensioni con testo, diviso per menu, locale, personale e conto. Il punteggio di una categoria è la quota di citazioni positive. Si trova in [Analitiche Recensioni](https://www.qubisoftware.com/dashboard/analytics/reviews).
+
+### Sala, cucina e HACCP
+
+- **Tavoli aperti**: le comande aperte adesso, in tavoli e coperti, con attesa e totale. È un widget, per una sede sola; la pagina è [Comande](https://www.qubisoftware.com/dashboard/comande).
+- **In attesa**, **In preparazione** e **Pronti da servire**: i piatti della cucina adesso, per stato. Sono nel widget **Cucina adesso**, per una sede sola.
+- **Temperature registrate**: le temperature registrate oggi sul totale di quelle previste (per ogni attrezzatura attiva, una per ogni controllo mattina, pomeriggio e sera abilitato). Sta nel widget **HACCP di oggi**.
+- **Fuori range**: le temperature di oggi fuori dai limiti. Sta nel widget **HACCP di oggi**; la pagina è [HACCP](https://www.qubisoftware.com/dashboard/haccp/overview).
+- **Non conformità aperte**: le non conformità HACCP ancora da chiudere. Sta nei widget **HACCP di oggi** e **Non conformità aperte**.
+
+### Confronto tra sedi
+
+Con **Tutte le sedi** scelto e almeno due sedi attive, nella dashboard trovi widget che mettono le sedi una accanto all'altra, con gli stessi criteri delle pagine di analitiche:
+
+- **Vendite per sede**: il venduto del periodo di ogni sede, con il margine in percentuale.
+- **Food cost per sede**: il costo delle materie prime del venduto diviso il venduto, in percentuale.
+- **MOL per sede**: ricavi meno costi operativi di ogni sede, con la percentuale sui ricavi.
+- **Costi per sede**: le uscite del periodo di ogni sede, con la parte fissa.
+- **Coperti per sede**: i coperti venduti e lo scontrino medio a coperto.
+- **Sprechi per sede**: il valore buttato e il numero di registrazioni.
+- **Magazzino per sede**: il valore del magazzino di oggi e gli articoli sotto scorta.
+- **Sottoscorta per sede**: gli articoli sotto la scorta minima e quelli in negativo.
+- **Fuori range HACCP per sede**: le temperature fuori range degli ultimi 30 giorni sul totale dei controlli.
+- **Punteggio Google per sede**: la media delle recensioni Google di ogni sede.
+
+## Buono a sapersi
+
+- Per far comparire un numero nella tua dashboard vedi [Come si aggiunge un widget alla dashboard](/aggiungere-widget-alla-dashboard).
+- Il periodo cambia i totali ma non le fotografie dell'adesso, come il valore del magazzino: vedi [Come si cambia il periodo nelle analitiche](/cambiare-periodo-analitiche).
+- I numeri sono veri quanto i dati: vendite collegate alle ricette, fatture collegate agli articoli, giacenze aggiornate. Quando un numero non ti torna, controlla prima da lì.

@@ -1,0 +1,52 @@
+---
+title: "Come si calcola il valore del magazzino"
+description: "Il valore del magazzino è la quantità di ogni lotto per il suo costo. Qui vedi la formula, come si legge il grafico nel tempo e perché entrate e uscite non tornano con la spesa."
+keywords: ["come si calcola il valore del magazzino", "quanto vale il mio magazzino", "perché il valore del magazzino è cambiato", "valore del magazzino non torna", "valore in entrata e valore in uscita cosa sono", "differenza tra valore in entrata e spesa fornitori", "valore inventario nel tempo come si calcola", "perché il valore del magazzino è negativo", "valore magazzino e giacenza negativa", "capitale fermo in magazzino", "valore delle rimanenze", "il valore del magazzino dipende dal periodo"]
+noindex: true
+---
+
+Il valore del magazzino è quanto varrebbe, al costo, la merce che hai sugli scaffali adesso. Qubi lo calcola lotto per lotto, quindi segue i prezzi a cui hai davvero comprato. Se un numero ti sembra strano, quasi sempre c'è dietro una giacenza da correggere o un carico mancante.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/analytics/inventory" horizontal />
+
+## La formula
+
+**Valore del magazzino = somma, su tutti i lotti, di quantità rimasta × costo al grammo**
+
+(per gli articoli contati a pezzi, il costo è per unità). Ogni lotto ha il suo costo, quello della fattura o del carico da cui è nato.
+
+Esempio con numeri tondi. Hai due lotti di farina: 20 kg comprati a 0,80 € al chilo e 10 kg a 1,00 € al chilo. Il valore è 20 × 0,80 + 10 × 1,00 = 16 + 10 = **26 €**. Se ne usi 15 kg presi dal primo lotto, restano 5 kg a 0,80 € e 10 kg a 1,00 €, cioè **14 €**.
+
+Dove lo vedi:
+
+- **Valore magazzino ora**, nelle [Analitiche Inventario](https://www.qubisoftware.com/dashboard/analytics/inventory): la fotografia di adesso, che non dipende dal periodo scelto.
+- **Valore (i.e.)**, nella pagina [Inventario](https://www.qubisoftware.com/dashboard/inventory/inventory): lo stesso valore, IVA esclusa.
+- Nel widget **Magazzino per sede**, sede per sede.
+
+## Valore in entrata, in uscita e differenza
+
+Questi tre numeri sono invece movimenti del periodo che scegli:
+
+- **Valore in entrata (i.e.)**: la merce entrata a magazzino, cioè carichi da fattura, produzioni e rettifiche in aumento. È quanto è entrato, non quanto hai pagato ai fornitori.
+- **Valore in uscita (i.e.)**: la merce uscita, cioè consumi da vendita, sprechi, scarichi e rettifiche in diminuzione.
+- **Differenza (i.e.)**: entrate meno uscite. Positiva, il magazzino si è caricato; negativa, si è svuotato.
+
+Esempio: in un mese entrano 4.000 € di merce e ne escono 3.500 €. La **Differenza** è +500 €: il valore del magazzino a fine mese è 500 € più alto di quello a inizio mese.
+
+I **Movimenti totali** contano quante righe di movimento sono state registrate, non quanti prodotti.
+
+## Il grafico nel tempo
+
+**Valore Inventario nel Tempo** parte dal valore di oggi e va all'indietro: per ogni giorno annulla i movimenti successivi. Il valore di un giorno passato è quindi quello di oggi meno quanto è entrato e più quanto è uscito da allora. Se i movimenti sono completi, il grafico è fedele; se manca un carico, il passato risulta sbagliato.
+
+## Perché il valore può sembrare sbagliato
+
+- Se vendi o scarichi prima di aver registrato il carico, la giacenza va sotto zero. Il numero **Stock Negativo** conta gli articoli in questa situazione: vedi [Cosa vuol dire stock negativo e come si sistema](/stock-negativo-inventario).
+- Se un articolo ha un prezzo sbagliato nella fattura, il suo lotto vale troppo o troppo poco: correggi il collegamento o il prezzo.
+- Se non fai la conta, la giacenza di Qubi si allontana da quella vera: vedi [Come si fa la conta dell'inventario](/fare-conta-inventario).
+
+## Buono a sapersi
+
+- «(i.e.)» nei titoli vuol dire IVA esclusa.
+- Per leggere la pagina vedi [Come si leggono le analitiche dell'inventario](/leggere-analitiche-inventario) e [Come si vede quanto vale il magazzino nel tempo](/valore-magazzino-nel-tempo).
+- Per i lotti e il loro costo vedi [Come si vedono i lotti e i movimenti di un prodotto](/vedere-lotti-articolo).

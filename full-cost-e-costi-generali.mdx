@@ -1,0 +1,57 @@
+---
+title: "Full cost e costi generali: come si calcolano"
+description: "Il full cost aggiunge al costo degli ingredienti il tempo del personale e una quota delle spese fisse. Ecco come si calcolano produzione e costi generali, con un esempio."
+keywords: ["cosa vuol dire full cost", "come si calcola il full cost", "cosa sono i costi generali", "cosa sono le spese generali di un piatto", "perché il mio piatto costa più degli ingredienti", "come viene calcolata la quota di affitto sul piatto", "overhead cosa significa", "costo di produzione di un piatto", "costo orario del personale nei piatti", "come cambia il full cost se aumenta l'affitto", "full cost per sede", "costo pieno di un piatto"]
+noindex: true
+---
+
+Un piatto non costa solo gli ingredienti. Il **Full Cost** è il costo pieno: ingredienti, tempo del personale in cucina e una quota delle spese fisse dell'attività. Qubi lo calcola per ogni ricetta e lo usa per il margine. Lo vedi nella scheda **Panoramica** della ricetta, sotto **Analisi Costi Ricetta**.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/products/recipes" horizontal />
+
+## Le tre parti del full cost
+
+<Steps>
+  <Step>
+    **Food Cost (i.e.)**: la somma del costo di ogni ingrediente, cioè quantità lorda per prezzo al chilo. Se guardi un periodo passato, Qubi usa i prezzi di quel periodo.
+  </Step>
+  <Step>
+    **Produzione (i.e.)**: il costo del tempo dello staff. Si calcola così: minuti di preparazione × costo orario di preparazione, più minuti di cottura × costo orario di cottura, più minuti di impiattamento × costo orario di impiattamento. I costi orari si scrivono per ogni sede.
+  </Step>
+  <Step>
+    **Generali (i.e.)**: la quota di spese fisse (affitto, utenze, abbonamenti, personale fisso) che pesa su ogni piatto venduto.
+  </Step>
+</Steps>
+
+**Full Cost = Food Cost + Produzione + Generali**
+
+## Come si calcolano i costi generali
+
+Qubi guarda quanto pesano le spese fisse sul fatturato e applica la stessa percentuale al prezzo di ogni piatto:
+
+**Generali = (spese fisse totali ÷ fatturato totale) × prezzo netto del piatto**
+
+Esempio con numeri tondi. In un mese le spese fisse sono 10.000 € e il fatturato è 100.000 €: le spese fisse pesano il 10% del fatturato. Su un piatto da 10 € IVA esclusa, i **Generali (i.e.)** sono il 10% di 10 €, cioè **1,00 €**.
+
+Esempio completo dello stesso piatto:
+
+- ingredienti: 3,00 €;
+- produzione: 5 minuti di preparazione a 18 € l'ora = 1,50 €;
+- generali: 1,00 €.
+
+Il **Full Cost** è 3,00 + 1,50 + 1,00 = **5,50 €**. Con un prezzo di 10 € IVA esclusa il margine è 4,50 €, il 45%.
+
+## Cosa fa cambiare i costi generali
+
+- **Se le spese fisse salgono e il fatturato resta uguale**, la percentuale cresce e ogni piatto costa di più. Un affitto che passa da 10.000 € a 12.000 € su 100.000 € porta i generali dal 10% al 12%: il piatto da 10 € ha 1,20 € di generali.
+- **Se il fatturato cresce**, la stessa spesa fissa si divide su più incassi e la percentuale scende.
+- **Se guardi tutte le sedi insieme**, Qubi usa la media delle spese generali delle sedi attive; con una sede scelta, usa i numeri di quella sede.
+- **Il metodo di calcolo** lo scegli sede per sede: dalle vendite della cassa, dallo scenario previsionale, oppure in automatico a seconda di quante vendite ci sono. Vedi [Come si sceglie il metodo del full cost](/scegliere-il-metodo-full-cost).
+
+## Buono a sapersi
+
+- «(i.e.)» nei titoli vuol dire IVA esclusa.
+- Se una ricetta non si vende (un impasto, una base) lascia il prezzo a 0: Qubi smette di calcolarne margine e food cost.
+- Per leggere la scheda **Panoramica**, il periodo e la sede vedi [Come si leggono i costi di una ricetta](/leggere-costi-ricetta).
+- Per i minuti e i costi orari vedi [Come si modificano i dati di una sede](/modificare-i-dati-di-una-sede).
+- Per il margine e il food cost in percentuale vedi [Cosa vuol dire food cost e come si calcola il margine](/food-cost-percentuale-e-margine).

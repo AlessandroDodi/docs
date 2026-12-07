@@ -1,0 +1,70 @@
+---
+title: "Cosa vuol dire food cost e come si calcola il margine"
+description: "Il food cost è quanto ti costano gli ingredienti rispetto a quello che incassi; il margine è quello che resta dopo tutti i costi del piatto. Ecco le formule, con un esempio, e dove si leggono in Qubi."
+keywords: ["cosa vuol dire food cost", "come si calcola il food cost", "food cost percentuale", "quanto deve essere il food cost", "differenza tra food cost e margine", "come si calcola il margine di un piatto", "perché il margine è diverso dal food cost", "il food cost è basso ma il margine anche", "food cost teorico", "margine percentuale cosa significa", "come faccio a sapere se un piatto rende", "fud cost"]
+noindex: true
+---
+
+Il **food cost** dice quanto del prezzo di un piatto se ne va in ingredienti. Il **margine** dice quanto ti resta dopo aver pagato tutto: ingredienti, tempo di cucina e quota di spese fisse. Sono due numeri diversi e si leggono insieme: un food cost basso non basta se il piatto richiede tanto lavoro o pesa molto sulle spese.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/analytics/costs" horizontal />
+
+## Il food cost in percentuale
+
+La formula è questa:
+
+**Food cost % = costo degli ingredienti venduti ÷ vendite (IVA esclusa) × 100**
+
+Il costo degli ingredienti è quello delle ricette vendute nel periodo, fissato al momento di ogni vendita: se il prezzo di un ingrediente cambia dopo, il passato non si muove.
+
+Esempio con numeri tondi. In un mese incassi 20.000 € (IVA esclusa) e gli ingredienti dei piatti venduti sono costati 6.000 €. Il food cost è 6.000 ÷ 20.000 = **30%**: di ogni euro incassato, 30 centesimi sono ingredienti.
+
+Lo trovi in tre posti:
+
+- In [Analitiche Costi](https://www.qubisoftware.com/dashboard/analytics/costs), nel grafico **Trend Food Cost % (Teorico)**: una linea giorno per giorno. Un giorno senza vendite vale 0.
+- In **Food cost per sede**, widget della dashboard con **Tutte le sedi**, che confronta le sedi con la stessa formula.
+- Nella scheda **Panoramica** di ogni ricetta, dove **Food Cost (i.e.)** è il costo degli ingredienti di quel piatto e la barra **Composizione del Prezzo** ne mostra la quota sul prezzo netto.
+
+<Note>
+  Le righe di scontrino non collegate a una ricetta valgono zero ingredienti. Se il collegamento tra cassa e ricette è incompleto, il food cost risulta più basso del vero.
+</Note>
+
+## Il margine
+
+Qui i costi sono tre, come nella scheda **Panoramica** della ricetta, sotto **Analisi Costi Ricetta**:
+
+- **Food Cost (i.e.)**, gli ingredienti;
+- **Produzione (i.e.)**, il tempo del personale per preparare, cuocere e impiattare;
+- **Generali (i.e.)**, la quota di spese fisse che pesa su ogni piatto.
+
+La loro somma è il **Full Cost**. Poi:
+
+**Margine % = (prezzo netto − Full Cost) ÷ prezzo netto × 100**
+
+Esempio su un piatto che vendi a 10 € IVA esclusa: ingredienti 3,00 €, produzione 1,50 €, generali 1,00 €. Il Full Cost è 5,50 €, il margine è 4,50 € e quindi **45%**. Il food cost dello stesso piatto è 30%.
+
+### Il margine delle vendite
+
+Nelle [Analitiche Vendite](https://www.qubisoftware.com/dashboard/analytics/sales) il conto è lo stesso, fatto su tutto il venduto del periodo:
+
+- **Costo Ricette (i.e.)** somma ingredienti, produzione e quota generali dei piatti venduti;
+- **Margine (i.e.)** è il venduto meno il **Costo Ricette (i.e.)**, senza contare i coperti;
+- **Margine %** è quel margine diviso per le vendite, sempre senza coperti.
+
+Con 20.000 € di vendite e 11.000 € di **Costo Ricette (i.e.)**, il **Margine (i.e.)** è 9.000 € e il **Margine %** è 45%.
+
+## Il margine che vorresti
+
+Se nei dettagli della ricetta scrivi un **Margine target (%)**, l'**Analisi target** ti dice cosa servirebbe per arrivarci. Con target 60% sul piatto di prima:
+
+- **Costo Target (i.e.)** = prezzo netto × (1 − target) = 10 × 0,40 = **4,00 €**: il costo massimo che il piatto potrebbe avere;
+- **Prezzo Target (i.e.)** = Full Cost ÷ (1 − target) = 5,50 ÷ 0,40 = **13,75 €**: il prezzo a cui dovresti vendere con questi costi;
+- **Food Cost Target (i.e.)** = Costo Target − (produzione + generali) = 4,00 − 2,50 = **1,50 €**: quanto potrebbero costare al massimo gli ingredienti.
+
+## Buono a sapersi
+
+- «(i.e.)» nei titoli vuol dire IVA esclusa: tutti questi numeri sono al netto dell'IVA.
+- Per scrivere prezzo e margine target vedi [Come si imposta prezzo di vendita e margine di una ricetta](/prezzo-vendita-e-margine-ricetta).
+- Per leggere i tre costi di un piatto vedi [Come si leggono i costi di una ricetta](/leggere-costi-ricetta) e per il solo costo degli ingredienti [Come si calcola il food cost di un piatto](/calcolare-food-cost-ricetta).
+- Per capire da dove viene la quota di generali vedi [Full cost e costi generali: come si calcolano](/full-cost-e-costi-generali).
+- Per l'elenco di tutti i numeri vedi [Tutti i KPI di Qubi, uno per uno](/tutti-i-kpi-di-qubi).
