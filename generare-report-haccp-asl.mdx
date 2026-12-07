@@ -1,0 +1,41 @@
+---
+title: "Come si genera il report HACCP per l'ispezione ASL"
+description: "Un solo PDF con tutti i registri del periodo e le non conformità con le azioni correttive, firmato con un'impronta che prova che non è stato modificato."
+keywords: ["report per l'asl", "arriva l'ispezione cosa stampo", "come stampo tutti i registri haccp", "pdf per il controllo asl", "report haccp", "impronta sha-256 cos'è", "report ispezione", "stampare i registri per il controllo", "scaricare registri haccp di un mese", "report asl non modificabile", "report aasl"]
+noindex: true
+---
+
+Quando arriva un controllo, il documento che serve è uno solo: tutte le registrazioni del periodo, ordinate, e le non conformità con quello che hai fatto per rimediare. Qubi lo prepara in un PDF. Su ogni pagina è stampata l'impronta SHA-256 del contenuto, registrata insieme all'ora in cui il report è stato generato: chi verifica può controllare che il documento non sia stato modificato dopo.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/haccp/storico?registro=report" horizontal />
+
+## Generare il report
+
+<Steps>
+  <Step>
+    Apri lo [Storico](https://www.qubisoftware.com/dashboard/haccp/storico), premi il pulsante dei filtri e in **Vista** scegli **Report ASL**.
+  </Step>
+  <Step>
+    Con **Dal** e **Al** scegli il periodo da stampare, per esempio l'ultimo mese, e premi **Applica**. Se hai più sedi, il report è quello della sede scelta in alto a sinistra.
+  </Step>
+  <Step>
+    Nel riquadro **Report per l'ispezione** controlla la riga **Periodo** e premi **Genera report**. Tra parentesi leggi quante registrazioni contiene.
+
+    <Frame caption="Il riquadro «Report per l'ispezione» dello Storico, con il periodo e il pulsante «Genera report»">
+      <img src="/images/generare-report-haccp-asl/report-ispezione-1600x651-f0364abc.webp" alt="Il riquadro «Report per l'ispezione» dello Storico, con il periodo e il pulsante «Genera report»" width="1600" height="651" />
+    </Frame>
+  </Step>
+  <Step>
+    Il PDF si scarica e compare un avviso **Report generato**.
+  </Step>
+</Steps>
+
+<Note>
+  Se il periodo contiene più di 250 registrazioni per registro, Qubi te lo dice: restringi le date per avere un report completo.
+</Note>
+
+## Dopo la generazione
+
+- Nella tabella **Report generati** trovi ogni report fatto, con **Generato il**, **Periodo**, il numero di registrazioni e l'**Impronta SHA-256**.
+- Per stampare solo una parte dei registri, con i tuoi filtri, c'è un altro modo: [come si stampa lo storico HACCP in PDF](/stampare-storico-haccp-pdf).
+- Prima di generare il report chiudi le non conformità ancora aperte: [come si chiude una non conformità](/chiudere-non-conformita-haccp).

@@ -46,6 +46,23 @@
             "pages": [
               "index",
               {
+                "group": "Primi passi",
+                "icon": "rocket",
+                "pages": [
+                  "creare-account-e-attivita",
+                  "configurare-la-prima-sede",
+                  "panoramica-di-qubi-e-barra-laterale",
+                  "leggere-e-personalizzare-la-home",
+                  "da-dove-cominciare",
+                  "provare-qubi-con-una-ricetta-demo",
+                  "i-piani-di-qubi",
+                  "usare-qubi-dal-telefono",
+                  "dal-nulla-al-food-cost",
+                  "dal-nulla-al-magazzino-aggiornato",
+                  "come-chiedere-aiuto"
+                ]
+              },
+              {
                 "group": "Articoli, ricette e menu",
                 "icon": "chef-hat",
                 "pages": [
@@ -218,7 +235,70 @@
                 "icon": "thermometer",
                 "pages": [
                   "leggere-pagina-haccp",
-                  "registrare-temperatura-frigo"
+                  "aggiungere-frigorifero-haccp",
+                  "cambiare-range-temperatura-frigo",
+                  "registrare-temperatura-frigo",
+                  "recuperare-controllo-haccp-in-ritardo",
+                  "temperatura-fuori-range-cosa-fare",
+                  "chiudere-non-conformita-haccp",
+                  "registrare-sanificazione-attrezzatura",
+                  "aggiungere-attrezzatura-da-sanificare",
+                  "compilare-registri-haccp-da-telefono",
+                  "registrare-abbattimento",
+                  "registrare-cottura-al-cuore",
+                  "registrare-mantenimento-caldo",
+                  "stampare-storico-haccp-pdf",
+                  "generare-report-haccp-asl",
+                  "aggiungere-addetto-haccp",
+                  "generare-manuale-autocontrollo-haccp",
+                  "caricare-documento-haccp",
+                  "registrare-scongelamento",
+                  "registrare-olio-di-frittura",
+                  "registrare-ricevimento-merci-haccp",
+                  "completare-ricevimento-merci-con-ddt",
+                  "registrare-pulizie-locali",
+                  "registrare-controllo-infestanti",
+                  "registrare-manutenzione-attrezzatura",
+                  "registrare-smaltimento-alimenti",
+                  "compilare-checklist-apertura-chiusura",
+                  "registrare-reclamo-cliente"
+                ]
+              },
+              {
+                "group": "Costi e scadenze",
+                "icon": "wallet",
+                "pages": [
+                  "aggiungere-costo-fisso-o-ricorrente",
+                  "modificare-o-eliminare-un-costo",
+                  "importare-costi-da-excel",
+                  "segnare-costo-pagato",
+                  "leggere-i-costi-del-mese",
+                  "scegliere-la-categoria-di-un-costo",
+                  "impostare-il-budget",
+                  "leggere-budget-e-scostamento",
+                  "confrontare-budget-di-due-mesi",
+                  "leggere-lo-scadenziario",
+                  "segnare-pagate-fatture-dallo-scadenziario"
+                ]
+              },
+              {
+                "group": "Analitiche",
+                "icon": "chart-column",
+                "pages": [
+                  "dove-trovo-le-analitiche",
+                  "cambiare-periodo-analitiche",
+                  "leggere-matrice-ricette",
+                  "leggere-analitiche-vendite",
+                  "leggere-analitiche-spreco",
+                  "scaricare-sprechi-in-csv",
+                  "leggere-analitiche-inventario",
+                  "leggere-analitiche-fornitura",
+                  "leggere-analitiche-costi",
+                  "leggere-analitiche-mol-ebitda",
+                  "leggere-analitica-budget",
+                  "analizzare-la-spesa-per-tag",
+                  "leggere-analitiche-recensioni",
+                  "leggere-le-spiegazioni-dei-grafici"
                 ]
               },
               {
@@ -226,6 +306,69 @@
                 "icon": "trending-up",
                 "pages": [
                   "collegare-la-cassa"
+                ]
+              },
+              {
+                "group": "Sala, cucina e cassa",
+                "icon": "utensils",
+                "pages": [
+                  "disegnare-la-sala-e-i-tavoli",
+                  "modificare-o-eliminare-un-tavolo",
+                  "aggiungere-arredi-alla-mappa-della-sala"
+                ]
+              },
+              {
+                "group": "Personale e turni",
+                "icon": "users",
+                "pages": [
+                  "aggiungere-un-dipendente",
+                  "modificare-dati-e-contratto-dipendente",
+                  "assegnare-mansioni-e-reparto-al-dipendente",
+                  "collegare-account-qubi-al-dipendente",
+                  "scegliere-sedi-dove-lavora-il-dipendente",
+                  "archiviare-dipendente-che-non-lavora-piu",
+                  "creare-un-turno",
+                  "creare-turno-spezzato",
+                  "pubblicare-i-turni",
+                  "modificare-o-eliminare-un-turno",
+                  "ripetere-turno-su-piu-giorni",
+                  "copiare-la-settimana-precedente",
+                  "usare-turni-preimpostati-nel-planning",
+                  "spostare-o-copiare-un-turno",
+                  "lasciare-un-turno-scoperto",
+                  "stampare-il-piano-dei-turni",
+                  "vedere-la-giornata-nel-planning",
+                  "vedere-costo-del-personale-sui-turni",
+                  "leggere-gli-avvisi-del-planning",
+                  "segnare-ferie-o-malattia"
+                ]
+              },
+              {
+                "group": "Assistente e WhatsApp",
+                "icon": "message-circle",
+                "pages": [
+                  "aprire-assistente-in-app",
+                  "cosa-chiedere-all-assistente",
+                  "chiedere-giacenze-all-assistente",
+                  "registrare-movimenti-con-assistente",
+                  "chiedere-food-cost-all-assistente",
+                  "creare-e-modificare-ricetta-in-chat",
+                  "riempire-carrello-in-chat",
+                  "chiedere-fatture-e-scadenze-all-assistente",
+                  "segnare-fattura-pagata-con-assistente",
+                  "registrare-temperature-haccp-in-chat",
+                  "chiedere-turni-e-presenze-all-assistente",
+                  "chiedere-vendite-e-numeri-all-assistente",
+                  "chiedere-comande-e-asporti-all-assistente",
+                  "chiedere-come-si-fa-all-assistente",
+                  "confermare-le-modifiche-dell-assistente",
+                  "eliminare-con-assistente",
+                  "controllare-cosa-ha-fatto-assistente",
+                  "riprendere-chat-della-cronologia",
+                  "parlare-con-una-persona-del-team",
+                  "cambiare-personalita-assistente",
+                  "cominciare-con-agente-whatsapp",
+                  "caricare-bolla-da-whatsapp"
                 ]
               },
               {

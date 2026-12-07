@@ -1,0 +1,67 @@
+---
+title: "Come si importano i costi da Excel"
+description: "Scarichi il modello Excel dalla pagina Costi, scrivi una riga per ogni costo del mese (per esempio le buste paga) e lo ricarichi: Qubi li crea tutti insieme."
+keywords: ["come importo i costi da excel", "caricare le buste paga", "inserire tanti costi insieme", "template excel costi", "importare stipendi da excel", "devo scrivere i costi uno a uno?", "dove scarico il modello dei costi", "importa costi", "il file dei costi non viene letto", "costi doppi dopo l'importazione"]
+noindex: true
+---
+
+Quando in un mese hai tanti costi da scrivere, per esempio una riga per ogni busta paga, non serve inserirli uno a uno. Scarichi il modello Excel, lo compili e lo ricarichi nella pagina [Costi](https://www.qubisoftware.com/dashboard/costs/costs): Qubi crea tutti i costi in un colpo.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/costs/costs" horizontal />
+
+## Scaricare e compilare il modello
+
+<Steps>
+  <Step>
+    Apri [Costi](https://www.qubisoftware.com/dashboard/costs/costs) e scegli in **Periodo** il mese in cui devono entrare i costi.
+  </Step>
+  <Step>
+    Premi **Importa da Excel**, in alto a destra.
+
+    <Frame caption="Il pulsante «Importa da Excel» nella pagina Costi">
+      <img src="/images/importare-costi-da-excel/pulsante-importa-1600x295-2291342f.webp" alt="Il pulsante «Importa da Excel» nella pagina Costi" width="1600" height="295" />
+    </Frame>
+  </Step>
+  <Step>
+    Premi **Scarica template Excel (.xlsx)** e apri il file. Il foglio **Import costi** è quello da compilare; nel foglio **Esempi** trovi due righe già scritte da cui prendere spunto.
+
+    <Frame caption="La finestra «Importa costi da Excel»: il pulsante per scaricare il modello e il riquadro dove trascinare il file">
+      <img src="/images/importare-costi-da-excel/finestra-importa-1280x1006-9e921513.webp" alt="La finestra «Importa costi da Excel»: il pulsante per scaricare il modello e il riquadro dove trascinare il file" width="1280" height="1006" />
+    </Frame>
+  </Step>
+  <Step>
+    Scrivi una riga per ogni costo. Servono sempre **Nome**, **Categoria**, **Frequenza** e **Importo imponibile**; categoria e frequenza si scelgono dal menu a tendina della cella.
+  </Step>
+  <Step>
+    Compila le altre colonne solo se servono:
+
+    - **Sedi**: vuota vale per tutte le sedi; più sedi si separano con una virgola.
+    - **Data inizio**: vuota vale il mese scelto nella pagina Costi.
+    - **IVA (%)**: vuota vale 0, come per gli stipendi.
+    - **Mesi di ripetizione**: solo con la frequenza **Personalizzato**, i mesi separati da virgola, per esempio `1, 4, 7, 10`.
+  </Step>
+</Steps>
+
+## Caricare il file
+
+<Steps>
+  <Step>
+    Torna nella finestra **Importa costi da Excel** e trascina il file nel riquadro, oppure cliccaci sopra per sceglierlo dal computer.
+  </Step>
+  <Step>
+    Leggi il riepilogo: Qubi ti dice quanti costi sono pronti da importare e, se una riga ha un problema, quale riga e perché.
+  </Step>
+  <Step>
+    Premi **Importa** con il numero dei costi. Alla fine la finestra ti conferma quanti ne ha creati.
+  </Step>
+</Steps>
+
+<Note>
+  Se un costo con lo stesso nome è già presente in quel mese, Qubi lo salta: così caricando due volte lo stesso file non ti ritrovi i costi doppi.
+</Note>
+
+## Buono a sapersi
+
+- La colonna **Totale (anteprima)** si calcola da sola e serve solo a te per controllare: Qubi non la legge.
+- Le righe con un problema restano fuori, le altre entrano lo stesso: correggi quelle nel file e ricaricalo.
+- I costi importati sono costi come gli altri: si modificano e si segnano pagati dalla stessa pagina. Vedi [Come si modifica o si elimina un costo](/modificare-o-eliminare-un-costo).

@@ -1,0 +1,65 @@
+---
+title: "Come si legge la matrice delle ricette (Stelle, Enigmi, Cani)"
+description: "La pagina Analitiche Ricette divide il menu in quattro gruppi in base a quanto vendi e quanto guadagni: vedi subito quali piatti spingere e quali ripensare."
+keywords: ["quali sono i miei piatti migliori", "cosa sono stelle enigmi e cani", "menu engineering", "come leggo la matrice delle ricette", "quali piatti vendono ma non guadagno", "piatti da togliere dal menu", "cavalli di battaglia cosa significa", "quali ricette vendono di più", "ricette meno vendute", "differenza tra food cost e full cost nella matrice", "quali piatti hanno il margine più alto", "analitiche ricette"]
+noindex: true
+---
+
+La pagina **Analitiche Ricette** mette ogni piatto del tuo menu su una griglia: da una parte quanto si vende, dall'altra quanto rende in percentuale. In un colpo d'occhio vedi i piatti che ti fanno guadagnare e quelli che occupano posto sul menu senza dare niente. Servono ricette con un prezzo di vendita e vendite registrate nel periodo.
+
+<Card title="Apri questa pagina in Qubi" icon="square-arrow-out-up-right" href="https://www.qubisoftware.com/dashboard/analytics/recipes" horizontal />
+
+## Leggere la griglia
+
+<Steps>
+  <Step>
+    Apri [Analitiche Ricette](https://www.qubisoftware.com/dashboard/analytics/recipes) dalla voce **Ricette** sotto **Analitiche**, nel menu a sinistra.
+  </Step>
+  <Step>
+    Guarda la **Matrice Ricette (Menu Engineering)**. In orizzontale c'è la **Popolarità (Quantità Venduta)**, in verticale la **Redditività (Margine %)**. Ogni quadratino mostra le foto dei piatti che cadono lì, e un numero se sono molti.
+
+    <Frame caption="La matrice delle ricette: Popolarità in orizzontale, Redditività in verticale">
+      <img src="/images/leggere-matrice-ricette/matrice-1600x835-1d5ed1f9.webp" alt="La matrice delle ricette: Popolarità in orizzontale, Redditività in verticale" width="1600" height="835" />
+    </Frame>
+  </Step>
+  <Step>
+    Riconosci i quattro gruppi dall'angolo in cui stanno:
+
+    - **Stelle** (in alto a destra): vendono tanto e hanno un buon margine. Sono i tuoi piatti migliori.
+    - **Enigmi** (in alto a sinistra): hanno un ottimo margine ma si vendono poco. Vale la pena spingerli.
+    - **Cavalli di Battaglia** (in basso a destra): molto richiesti ma con poco margine. Controlla il prezzo o il costo.
+    - **Cani** (in basso a sinistra): non vendono e non portano guadagno.
+  </Step>
+  <Step>
+    Tocca un quadratino per vedere l'elenco dei piatti che ci stanno, con **Ricetta**, **Vendite** e **Margine**.
+  </Step>
+  <Step>
+    Premi la **i** accanto al titolo per leggere la spiegazione completa. I punteggi vanno da 1 a 10 e si basano sui valori minimo e massimo del periodo scelto.
+
+    <Frame caption="La spiegazione della matrice, con i quattro gruppi">
+      <img src="/images/leggere-matrice-ricette/info-matrice-1156x1520-3a4203fd.webp" alt="La spiegazione della matrice, con i quattro gruppi" width="1156" height="1520" />
+    </Frame>
+  </Step>
+</Steps>
+
+## Scegliere come si calcola il margine
+
+<Steps>
+  <Step>
+    In alto nella matrice, nel campo **Tipo Costo**, scegli **Full Cost** oppure **Food Cost**.
+  </Step>
+  <Step>
+    La griglia si ridisegna: con **Food Cost** il margine parte dal solo costo delle materie prime, con **Full Cost** dal costo pieno. Il metodo del full cost si sceglie nelle impostazioni: vedi [Come si sceglie il metodo del full cost](/scegliere-il-metodo-full-cost).
+  </Step>
+</Steps>
+
+## Sotto la matrice
+
+- **Ricette Più Vendute** e **Ricette Meno Vendute** seguono il periodo scelto in alto a destra: vedi [Come si cambia il periodo nelle analitiche](/cambiare-periodo-analitiche).
+- **Ricette con Margine Più Alto** e **Ricette con Margine Più Basso** elencano **Ricetta**, **Prezzo**, **Costo** e **Margine**.
+- In cima trovi i contatori di **Articoli**, **Ricette**, **Menù** e **Coperti**.
+
+## Buono a sapersi
+
+- Per alzare il margine di un piatto apri la sua scheda e cambia il prezzo: vedi [Come si imposta il prezzo di vendita e il margine di una ricetta](/prezzo-vendita-e-margine-ricetta).
+- Se un piatto ha un costo sbagliato, controlla le righe della ricetta: vedi [Come si legge il food cost di una ricetta](/leggere-costi-ricetta).
