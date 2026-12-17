@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Guide di Qubi",
-  "description": "Come si usa Qubi, il gestionale per la ristorazione: guide passo per passo con le schermate.",
+  "description": "Come si usa Qubi, il gestionale per la ristorazione: guide passo per passo, con le schermate.",
   "colors": {
     "primary": "#11703A",
     "light": "#23D461",
